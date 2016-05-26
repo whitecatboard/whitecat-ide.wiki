@@ -29,3 +29,7 @@ You can create a shortcut for the Whitecat Appp at your favorite place!
 Once Whitecat App is running you must view something like this:
 
 ![](http://whitecatboard.org/git/blockly-app.png)
+
+## Plug your Whitecat board
+
+Now you can plug your Whitecat board to a free USB port on your desktop through an USB cord. If all is fine you will see "Board connected" on the Whitecat App.
