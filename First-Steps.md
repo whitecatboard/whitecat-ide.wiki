@@ -1,6 +1,4 @@
-# First Steps
-
-## Required drivers
+# Required drivers
 
 Please note you need to download and install drivers for Win32 and MacOSX versions. The GNU/Linux version doesn't need any drivers, as usual ;)
 
@@ -16,7 +14,7 @@ You can download this drivers following one of this links:
 
 You can get a full list of available drivers and versions [here](https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx)
 
-## Install Blockly Environment
+# Install Blockly Environment
 
 Whitecat Blockly Environment ara available in Chrome Web Store.
 
