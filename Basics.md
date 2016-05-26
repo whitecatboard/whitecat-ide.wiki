@@ -22,7 +22,8 @@ Whitecat Blockly Environment ara available in Chrome Web Store.
 
 Open [last version of Google Chrome](https://www.google.com/chrome/browser/desktop), follow this [link](https://chrome.google.com/webstore/detail/whitecat/coaeegfmlkbggcilkfececcpoockialf), and follow the instructions.
 
-Once installed, go to Chrome Apps and run Whitecat:
+Once installed, go to Chrome Apps and run the Whitecat App:
 
 ![](http://whitecatboard.org/git/blockly-apps.png)
 
+You can create a shortcut for the Whitecat Appp at your favorite place!
