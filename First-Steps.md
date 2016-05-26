@@ -6,19 +6,19 @@ This drivers are required for communicate the Blockly Environment with the White
 
 You can download this drivers following one of this links:
 
-* [Linux 3.x.x](https://www.silabs.com/Support%20Documents/Software/Linux_3.x.x_VCP_Driver_Source.zip){:target="_blank"}
-* [Linux 2.6.x](https://www.silabs.com/Support%20Documents/Software/Linux_2.6.x_VCP_Driver_Source.zip){:target="_blank"}
-* [Mac OSX](https://www.silabs.com/Support%20Documents/Software/Mac_OSX_VCP_Driver.zip){:target="_blank"}
-* [Mac OSX](https://www.silabs.com/Support%20Documents/Software/Mac_OSX_VCP_Driver.zip){:target="_blank"}
-* [Windows](https://www.silabs.com/Support%20Documents/Software/CP210x_Windows_Drivers.zip){:target="_blank"}
+* [Linux 3.x.x](https://www.silabs.com/Support%20Documents/Software/Linux_3.x.x_VCP_Driver_Source.zip)
+* [Linux 2.6.x](https://www.silabs.com/Support%20Documents/Software/Linux_2.6.x_VCP_Driver_Source.zip)
+* [Mac OSX](https://www.silabs.com/Support%20Documents/Software/Mac_OSX_VCP_Driver.zip)
+* [Mac OSX](https://www.silabs.com/Support%20Documents/Software/Mac_OSX_VCP_Driver.zip)
+* [Windows](https://www.silabs.com/Support%20Documents/Software/CP210x_Windows_Drivers.zip)
 
-You can get a full list of available drivers and versions [here](https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx){:target="_blank"}
+You can get a full list of available drivers and versions [here](https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx)
 
 ## Install Blockly Environment
 
 Whitecat Blockly Environment ara available in Chrome Web Store.
 
-Open [last version of Google Chrome](https://www.google.com/chrome/browser/desktop){:target="_blank"}, follow this [link](https://chrome.google.com/webstore/detail/whitecat/coaeegfmlkbggcilkfececcpoockialf){:target="_blank"}, and follow the instructions.
+Open [last version of Google Chrome](https://www.google.com/chrome/browser/desktop), follow this [link](https://chrome.google.com/webstore/detail/whitecat/coaeegfmlkbggcilkfececcpoockialf), and follow the instructions.
 
 Once installed, go to Chrome Apps and run the Whitecat App:
 
