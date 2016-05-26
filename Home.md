@@ -1,3 +1,3 @@
 Basics:
-* [First steps](https://github.com/whitecatboard/blockly-environment/wiki/First-Steps)
+* [First Steps](https://github.com/whitecatboard/blockly-environment/wiki/First-Steps)
 
