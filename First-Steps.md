@@ -1,4 +1,4 @@
-# Basics
+# First Steps
 
 ## Required drivers
 
