@@ -15,3 +15,9 @@ You can download this drivers following this links:
 * [Windows](https://www.silabs.com/Support%20Documents/Software/CP210x_Windows_Drivers.zip)
 
 You can get a full list of available drivers and versions [here](https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx)
+
+## Install Blockly Environment
+
+Whitecat Blockly Environment ara available in Chrome Web Store.
+
+Open [last version of Google Chrome](https://www.google.com/chrome/browser/desktop) and follow this [link](https://chrome.google.com/webstore/detail/whitecat/coaeegfmlkbggcilkfececcpoockialf).
