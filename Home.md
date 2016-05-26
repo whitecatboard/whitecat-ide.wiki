@@ -1,3 +1,3 @@
 Basics:
-* [Bootloader](https://github.com/whitecatboard/LuaOS/wiki/Bootloader)
+* [Basics](https://github.com/whitecatboard/blockly-environment/wiki/Basics)
 
