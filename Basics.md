@@ -20,4 +20,7 @@ You can get a full list of available drivers and versions [here](https://www.sil
 
 Whitecat Blockly Environment ara available in Chrome Web Store.
 
-Open [last version of Google Chrome](https://www.google.com/chrome/browser/desktop) and follow this [link](https://chrome.google.com/webstore/detail/whitecat/coaeegfmlkbggcilkfececcpoockialf).
+Open [last version of Google Chrome](https://www.google.com/chrome/browser/desktop), follow this [link](https://chrome.google.com/webstore/detail/whitecat/coaeegfmlkbggcilkfececcpoockialf), and follow the instructions.
+
+Once installed, go to Chrome Apps and run Whitecat
+
