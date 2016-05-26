@@ -6,7 +6,7 @@ Please note you need to download and install drivers for Win32 and MacOSX versio
 
 This drivers are required for communicate the Blockly Environment with the Whitecat through a serial port connection.
 
-You can download this drivers following this links:
+You can download this drivers following one of this links:
 
 * [Linux 3.x.x](https://www.silabs.com/Support%20Documents/Software/Linux_3.x.x_VCP_Driver_Source.zip)
 * [Linux 2.6.x](https://www.silabs.com/Support%20Documents/Software/Linux_2.6.x_VCP_Driver_Source.zip)
