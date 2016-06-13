@@ -1,4 +1,4 @@
-In this tab you can write programs. Programs may be written in Blocks or directly in Lua according to your preferences.
+In this tab you can write programs. Programs can be written in Blocks or directly in Lua according to your preferences.
 
 In the future, Blocks and Lua will be connected, so a change in a Block will change Lua and a change in Lua will change the Block.
 
