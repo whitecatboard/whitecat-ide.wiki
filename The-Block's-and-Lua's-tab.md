@@ -17,6 +17,10 @@ We want to print the "Wellcome to the Whitecat" on the console, so we click on "
 When "print" block is selected drag it at your favourite place in the workspace:
 
 ![](http://whitecatboard.org/git/hello-world-3.png)
+
+Now select "abc" text in the "print" block and put the text "Wellcome to the Whitecat":
+
 ![](http://whitecatboard.org/git/hello-world-4.png)
+
 ![](http://whitecatboard.org/git/hello-world-5.png)
 ![](http://whitecatboard.org/git/hello-world-6.png)
