@@ -22,13 +22,13 @@ Open [last version of Google Chrome](https://www.google.com/chrome/browser/deskt
 
 Once installed, go to Chrome Apps and run the Whitecat App:
 
-![](http://whitecatboard.org/git/blockly-apps.png)
+![](http://whitecatboard.org/git/apps.png)
 
 You can create a shortcut for the Whitecat Appp at your favorite place!
 
 Once Whitecat App is running main window is showed:
 
-![](http://whitecatboard.org/git/blockly-app.png)
+![](http://whitecatboard.org/git/app.png)
 
 Now the environment is waiting for a Whitecat board.
 
@@ -36,4 +36,4 @@ Now the environment is waiting for a Whitecat board.
 
 Plug your Whitecat board through an USB cord to a free USB port on your desktop, and wait for board detection. Once detected the board's tab is updated with your board information:
 
-![](http://whitecatboard.org/git/blockly-app-connected.png)
+![](http://whitecatboard.org/git/app-connected.png)
