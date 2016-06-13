@@ -47,3 +47,7 @@ Once upgraded this dialog is showed, board reboots, and contents of board's tab 
 This section provides a VT100 terminal emulator that allows you to see your board's console output and send commands to the console.
 
 ![](http://whitecatboard.org/git/console.png)
+
+The whitecat board runs over LuaOS, so you can type any lua command and view the result on the console:
+
+![](http://whitecatboard.org/git/console-example.png)
