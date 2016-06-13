@@ -10,4 +10,6 @@ You can find this sections:
 
 ## Navigating through the File System
 
+At the initial state, File System's section show the contents of the File System's root, wich is the content of the file system that resides on the flash memory. The SD card is mounted in the "sd" folder.
+
 ![](http://whitecatboard.org/git/filesystem.png)
