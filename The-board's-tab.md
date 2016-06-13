@@ -10,4 +10,4 @@ You can find this sections:
 
 ## Navigating through the File System
 
-![](http://whitecatboard.org/git/file-system.png)
+![](http://whitecatboard.org/git/filesystem.png)
