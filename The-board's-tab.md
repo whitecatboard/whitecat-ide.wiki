@@ -41,3 +41,9 @@ If you want to install the firmware press the "Yes, install now" button. A progr
 Once upgraded this dialog is showed, board reboots, and contents of board's tab us updated:
 
 ![](http://whitecatboard.org/git/upgraded.png)
+
+## Console
+
+This section provides a VT100 terminal emulator that allows you to see your board's console output and send commands to the console.
+
+![](http://whitecatboard.org/git/console.png)
