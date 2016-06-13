@@ -26,5 +26,6 @@ Your first program is done! Now press ![](http://whitecatboard.org/git/play.png)
 
 ![](http://whitecatboard.org/git/hello-world-5.png)
 
+Navigate through the board's file system, find a folder for save the program, and enter the file name. A good place for store programs is your SD card ("sd" folder) and a good file name for start is "unnamed".
 
 ![](http://whitecatboard.org/git/hello-world-6.png)
