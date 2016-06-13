@@ -26,7 +26,7 @@ Once installed, go to Chrome Apps and run the Whitecat App:
 
 You can create a shortcut for the Whitecat Appp at your favorite place!
 
-Once Whitecat App is running you must view something like this:
+Once Whitecat App is running main window is showed:
 
 ![](http://whitecatboard.org/git/blockly-app.png)
 
