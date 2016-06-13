@@ -14,6 +14,8 @@ We want to print the "Wellcome to the Whitecat" on the console, so we click on "
 
 ![](http://whitecatboard.org/git/hello-world-2.png)
 
+When "print" block is selected drag it at your favourite place in the workspace:
+
 ![](http://whitecatboard.org/git/hello-world-3.png)
 ![](http://whitecatboard.org/git/hello-world-4.png)
 ![](http://whitecatboard.org/git/hello-world-5.png)
