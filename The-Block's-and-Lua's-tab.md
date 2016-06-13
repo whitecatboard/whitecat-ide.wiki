@@ -26,7 +26,7 @@ Your first program is done! Now press ![](http://whitecatboard.org/git/play.png)
 
 ![](http://whitecatboard.org/git/hello-world-5.png)
 
-Navigate through the board's file system, find a folder for save the program, and enter the file name. A good place for store programs is your SD card ("sd" folder) and a good file name for start is "unnamed". Take note that when you execute a program build with blocks the target file for it's execution is a Lua file; this is because your board's language is Lua, and blocks are translated into Lua code for it's execution.
+Navigate through the board's file system, find a folder for save the program, and enter the file name. A good place for store programs is your SD card ("sd" folder) and a good file name for start is "unnamed". Take note that when you execute a program builded with blocks the target file for it's execution is a Lua file; this is because your board's language is Lua, and blocks are translated into Lua code for it's execution.
 
 Once you have selected your folder and target file press the "Run" button in the dialog for run the program.
 
