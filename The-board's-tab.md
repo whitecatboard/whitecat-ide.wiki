@@ -33,3 +33,11 @@ For check for firmware upgrades click on the "Check form firmware updates" butto
 If a new firmware it's available this dialog will appear:
 
 ![](http://whitecatboard.org/git/new-firmware.png)
+
+If you want to install the firmware press the "Yes, install now" button. A progress of the firmware's upgrade is show on the screen:
+
+![](http://whitecatboard.org/git/upgrading.png)
+
+Once upgraded this dialog is showed, board reboots, and contents of board's tab us updated:
+
+![](http://whitecatboard.org/git/upgraded.png)
