@@ -21,3 +21,9 @@ You can expand any folder for view it's content doing a "click" on it with your 
 You can open files from this section doing a click on the file. Currently only xml and lua files can be opened here.
 
 In the future all action over the file system will be allowed: create folder, rename folders and files, move files, etc ...
+
+## Board status and firmware upgrade
+
+In this section you can view your board status and upgrade your board's firmware:
+
+![](http://whitecatboard.org/git/board-status.png)
