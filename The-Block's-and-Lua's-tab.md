@@ -9,3 +9,8 @@ Now we are going to build our first program using Blocks. In this program we wil
 At the first stage the Block's tab has am empty workspace. When programming with blocks you drag & drop blocks on the workspace for build the program:
 
 ![](http://whitecatboard.org/git/hello-world-1.png)
+![](http://whitecatboard.org/git/hello-world-2.png)
+![](http://whitecatboard.org/git/hello-world-3.png)
+![](http://whitecatboard.org/git/hello-world-4.png)
+![](http://whitecatboard.org/git/hello-world-5.png)
+![](http://whitecatboard.org/git/hello-world-6.png)
