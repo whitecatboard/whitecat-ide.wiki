@@ -17,3 +17,7 @@ At the initial state, File System's section show the contents of the File System
 You can expand any folder for view it's content doing a "click" on it with your mouse. For example, if you want to show the SD card contents, do a click on the "sd" folder:
 
 ![](http://whitecatboard.org/git/filesystem-folder.png)
+
+You can open files from this section doing a click on the file. Currently only xml and lua files can be opened here.
+
+In the future all action over the file system will be allowed: create folder, rename folders and files, move files, etc ...
