@@ -22,5 +22,7 @@ Now select "abc" text in the "print" block and put the text "Wellcome to the Whi
 
 ![](http://whitecatboard.org/git/hello-world-4.png)
 
+Your first program is done! Now press ![](http://whitecatboard.org/git/play.png) on the toolbar for run the program.
+
 ![](http://whitecatboard.org/git/hello-world-5.png)
 ![](http://whitecatboard.org/git/hello-world-6.png)
