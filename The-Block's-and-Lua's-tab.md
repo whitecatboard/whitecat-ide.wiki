@@ -33,3 +33,11 @@ Once you have selected your folder and target file press the "Run" button in the
 If you want to see the results go to the "Board's" tab and you will see "Wellcome to the Whitecat" on the console:
 
 ![](http://whitecatboard.org/git/hello-world-6.png)
+
+Now you can add another "print" block to your program with the text "Enjoy!!":
+
+![](http://whitecatboard.org/git/hello-world-7.png)
+
+Now press ![](http://whitecatboard.org/git/play.png) on the toolbar for run the program. Now program is executed without asking for the target file:
+
+![](http://whitecatboard.org/git/hello-world-8.png)
