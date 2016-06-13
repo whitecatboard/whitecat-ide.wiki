@@ -30,4 +30,6 @@ Navigate through the board's file system, find a folder for save the program, an
 
 Once you have selected your folder and target file press the "Run" button in the dialog for run the program.
 
+If you want to see the results go to the "Board's" tab and you will see "Wellcome to the Whitecat" on the console:
+
 ![](http://whitecatboard.org/git/hello-world-6.png)
