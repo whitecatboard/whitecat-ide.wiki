@@ -6,10 +6,14 @@ In the future, Blocks and Lua will be connected, so a change in a Block will cha
 
 Now we are going to build our first program using Blocks. In this program we will print the "Wellcome to the Whitecat" on the console.
 
-At the first stage the Block's tab has am empty workspace. When programming with blocks you drag & drop blocks on the workspace for build the program:
+At the first stage, the Block's tab has am empty workspace. When programming with blocks you drag & drop blocks on the workspace for build the program:
 
 ![](http://whitecatboard.org/git/hello-world-1.png)
+
+We want to print the "Wellcome to the Whitecat" on the console, so we click on "Text" on the block's toolbox, and then we click on the "print" block:
+
 ![](http://whitecatboard.org/git/hello-world-2.png)
+
 ![](http://whitecatboard.org/git/hello-world-3.png)
 ![](http://whitecatboard.org/git/hello-world-4.png)
 ![](http://whitecatboard.org/git/hello-world-5.png)
