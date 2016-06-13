@@ -1,1 +1,10 @@
-a
+In this tab you can write programs. Programs may be written in Blocks or directly in Lua according to your preferences.
+
+In the future, Blocks and Lua will be connected, so a change in a Block will change Lua and a change in Lua will change the Block.
+
+## Building your first Hello World program with blocks
+
+Now we are going to build our first program using Blocks. In this program we will print the "Wellcome to the Whitecat" on the console.
+
+At the first stage the Block's tab has am empty workspace. When programming with blocks you drag & drop blocks on the workspace for build the program:
+
