@@ -27,3 +27,5 @@ In the future all action over the file system will be allowed: create folder, re
 In this section you can view your board status and upgrade your board's firmware:
 
 ![](http://whitecatboard.org/git/board-status.png)
+
+For check for firmware upgrades click on the "Check form firmware updates" button. If your desktop is connected to the Internet the environment will check if a new firmware is available for your board.
