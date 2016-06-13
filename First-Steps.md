@@ -30,8 +30,10 @@ Once Whitecat App is running main window is showed:
 
 ![](http://whitecatboard.org/git/blockly-app.png)
 
+Now the environment is waiting for a Whitecat board.
+
 ## Plug your Whitecat board
 
-Now you can plug your Whitecat board to a free USB port on your desktop through an USB cord. If all is fine you will see "Board connected" on the Whitecat App.
+Plug your Whitecat board through an USB cord to a free USB port on your desktop, and wait for board detection. Once detected the board's tab is updated with your board information:
 
 ![](http://whitecatboard.org/git/blockly-app-connected.png)
