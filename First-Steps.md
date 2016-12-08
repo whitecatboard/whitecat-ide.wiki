@@ -2,7 +2,7 @@
 
 Please note you need to download and install drivers for Win32 and MacOSX versions. The GNU/Linux version doesn't need any drivers, as usual ;)
 
-This drivers are required for communicate the Blockly Environment with the Whitecat through a serial port connection.
+This drivers are required for communicate the Blockly Environment with your board through a serial port connection.
 
 You can download this drivers following one of this links:
 
@@ -16,7 +16,7 @@ You can get a full list of available drivers and versions [here](https://www.sil
 
 ## Install Blockly Environment
 
-Whitecat Blockly Environment ara available in Chrome Web Store.
+Blockly Environment ara available in Chrome Web Store.
 
 Open [last version of Google Chrome](https://www.google.com/chrome/browser/desktop), follow this [link](https://chrome.google.com/webstore/detail/whitecat/coaeegfmlkbggcilkfececcpoockialf), and follow the instructions.
 
@@ -32,8 +32,8 @@ Once Whitecat App is running main window is showed:
 
 Now the environment is waiting for a Whitecat board.
 
-## Plug your Whitecat board
+## Plug your board
 
-Plug your Whitecat board through an USB cord to a free USB port on your desktop, and wait for board detection. Once detected the board's tab is updated with your board information:
+Plug your board through an USB cord to a free USB port on your desktop, and wait for board detection. Once detected the board's tab is updated with your board information:
 
 ![](http://whitecatboard.org/git/app-connected.png)
