@@ -24,7 +24,7 @@ In the future all action over the file system will be allowed: create folder, re
 
 ## Board status and firmware upgrade
 
-In this section you can view your board's status and upgrade your board's firmware:
+In this section you can view your board's status and upgrade your board's firmware if your board has support for this:
 
 ![](http://whitecatboard.org/git/board-status.png)
 
