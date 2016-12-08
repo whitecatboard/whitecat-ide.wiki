@@ -48,6 +48,6 @@ This section provides a VT100 terminal emulator that allows you to see your boar
 
 ![](http://whitecatboard.org/git/console.png)
 
-The whitecat board runs over LuaOS, so you can type any lua command and view the result on the console:
+The whitecat board runs over Lua RTOS, so you can type any lua command and view the result on the console:
 
 ![](http://whitecatboard.org/git/console-example.png)
