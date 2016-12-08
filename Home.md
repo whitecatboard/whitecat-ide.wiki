@@ -7,6 +7,6 @@ General purpose blocks:
 
 * [Loops] (https://github.com/google/blockly/wiki/Loops)
 * [Logic] (https://github.com/google/blockly/wiki/Logic)
-* [Math] (https://github.com/google/blockly/wiki/Math)
 * [Text] (https://github.com/google/blockly/wiki/Text)
 * [Lists] (https://github.com/google/blockly/wiki/Lists)
+* [Variables] (https://github.com/google/blockly/wiki/Variables)
