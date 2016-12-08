@@ -6,6 +6,7 @@ Basics:
 General purpose blocks:
 
 * [Loops] (https://github.com/google/blockly/wiki/Loops)
+* [IfElse] (https://github.com/google/blockly/wiki/IfElse)
 * [Logic] (https://github.com/google/blockly/wiki/Logic)
 * [Text] (https://github.com/google/blockly/wiki/Text)
 * [Lists] (https://github.com/google/blockly/wiki/Lists)
