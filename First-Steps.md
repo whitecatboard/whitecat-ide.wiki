@@ -11,6 +11,17 @@ You can download this drivers following one of this links:
 * [Mac OSX](https://www.silabs.com/Support%20Documents/Software/Mac_OSX_VCP_Driver.zip)
 * [Windows](https://www.silabs.com/Support%20Documents/Software/CP210x_Windows_Drivers.zip)
 
+## How to set up
+
+The Blockly Environment precompiled binaries are not included in this repository because it contains lots of binaries, which would increase its size way too much.
+
+You can download the precompiled binaries following one of this links:
+
+* [Mac OSX] (http://whitecatboard.org/blockly/Whitecat-osx-x64.tar.gz)
+* [Linux 64] (http://whitecatboard.org/blockly/Whitecat-linux-x64.tar.gz)
+* [Windows 64] (http://whitecatboard.org/blockly/Whitecat-win-x64.tar.gz)
+
+
 ## Install Blockly Environment
 
 Blockly Environment ara available in Chrome Web Store.
