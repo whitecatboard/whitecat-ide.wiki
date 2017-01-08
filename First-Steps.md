@@ -18,8 +18,8 @@ The Blockly Environment precompiled binaries are not included in this repository
 You can download the precompiled binaries following one of this links:
 
 * [Mac OSX] (http://whitecatboard.org/blockly/Whitecat-osx-x64.zip)
-* [Linux 64] (http://whitecatboard.org/blockly/Whitecat-linux-x64.zip)
-* [Windows 64] (http://whitecatboard.org/blockly/Whitecat-win-x64.zip)
+* [Linux] (http://whitecatboard.org/blockly/Whitecat-linux-x64.zip)
+* [Windows] (http://whitecatboard.org/blockly/Whitecat-win-x64.zip)
 
 Once downloaded, unzip, and follow this instructions:
 
