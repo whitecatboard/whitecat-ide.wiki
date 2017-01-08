@@ -29,12 +29,12 @@ Once downloaded, uncompress, and follow this instructions:
    * Move Whitecat into Application.
    * Go to Applications and double click on the Whitecat icon:
 
-* Linux 64:
+* Linux:
 
    * Open the folder Whitecat-linux-x64.
    * Double click on the Whitecat icon.
 
-* Windows 64:
+* Windows:
 
    * Open the folder Whitecat-win-x64.
    * Double click on the Whitecat icon.
