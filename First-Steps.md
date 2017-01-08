@@ -21,20 +21,25 @@ You can download the precompiled binaries following one of this links:
 * [Linux 64] (http://whitecatboard.org/blockly/Whitecat-linux-x64.tar.gz)
 * [Windows 64] (http://whitecatboard.org/blockly/Whitecat-win-x64.tar.gz)
 
+Once downloaded, uncompress, and follow this instructions:
 
-## Install Blockly Environment
+* Mac OSX:
+   
+   * Open the folder Whitecat-osx-x64.
+   * Move Whitecat into Application.
+   * Go to Applications and double click on the Whitecat icon:
 
-Blockly Environment ara available in Chrome Web Store.
+* Linux 64:
 
-Open [last version of Google Chrome](https://www.google.com/chrome/browser/desktop), follow this [link](https://chrome.google.com/webstore/detail/whitecat/coaeegfmlkbggcilkfececcpoockialf), and follow the instructions.
+   * Open the folder Whitecat-linux-x64.
+   * Double click on the Whitecat icon.
 
-Once installed, go to Chrome Apps and run the Whitecat App:
+* Windows 64:
 
-![](http://whitecatboard.org/git/apps.png)
-
-You can create a shortcut for the Whitecat Appp at your favorite place!
-
-Once Whitecat App is running main window is showed:
+   * Open the folder Whitecat-win-x64.
+   * Double click on the Whitecat icon.
+    
+Once you double click on the Whitecat icon the main window is showed:
 
 ![](http://whitecatboard.org/git/app.png)
 
