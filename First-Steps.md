@@ -27,6 +27,4 @@
 
 ## Plug your board
 
-Plug your board through an USB cord to a free USB port on your desktop, and wait for board detection. Once detected the board's tab is updated with your board information:
-
-![](http://whitecatboard.org/git/app-connected.png)
+Plug your board through an USB cord to a free USB port on your desktop, and wait for board detection.
