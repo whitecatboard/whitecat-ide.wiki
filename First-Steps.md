@@ -10,36 +10,11 @@ Please note you need probably to download and install drivers for your board's U
 
 ## How to set up
 
-The Blockly Environment precompiled binaries are not included in this repository because it contains lots of binaries, which would increase its size way too much.
+1. Clone The Whitecat IDE repository:
 
-You can download the precompiled binaries following one of this links:
-
-* [Mac OSX] (http://whitecatboard.org/blockly/Whitecat-osx-x64.zip)
-* [Windows] (http://whitecatboard.org/blockly/Whitecat-win-x64.zip)
-
-Once downloaded, unzip, and follow this instructions:
-
-* Mac OSX:
-   
-   * Open the folder Whitecat-osx-x64.
-   * Move Whitecat into Application.
-   * Go to Applications and double click on the Whitecat icon:
-
-* Linux:
-
-   * Open the folder Whitecat-linux-x64.
-   * Double click on the Whitecat icon.
-
-* Windows:
-
-   * Open the folder Whitecat-win-x64.
-   * Double click on the Whitecat icon.
-    
-Once you double click on the Whitecat icon the main window is showed:
-
-![](http://whitecatboard.org/git/app.png)
-
-Now the environment is waiting for a Whitecat board.
+   ```lua
+   git clone --recursive https://github.com/whitecatboard/whitecat-ide
+   ```
 
 ## Plug your board
 
