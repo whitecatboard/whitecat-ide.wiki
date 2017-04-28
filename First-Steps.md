@@ -1,15 +1,12 @@
-## Required drivers
+## Prerequisites
 
-Please note you need to download and install drivers for Win32 and MacOSX versions. The GNU/Linux version doesn't need any drivers, as usual ;)
+Please note you need probably to download and install drivers for your board's USB-TO-SERIAL adapter for Windows and Mac OSX versions. The GNU/Linux version usually doesn't need any drivers. This drivers are required for connect to your board through a serial port connection.
 
-This drivers are required for communicate the Blockly Environment with your board through a serial port connection.
-
-You can download this drivers following one of this links:
-
-* [Linux 3.x.x](https://www.silabs.com/Support%20Documents/Software/Linux_3.x.x_VCP_Driver_Source.zip)
-* [Linux 2.6.x](https://www.silabs.com/Support%20Documents/Software/Linux_2.6.x_VCP_Driver_Source.zip)
-* [Mac OSX](https://www.silabs.com/Support%20Documents/Software/Mac_OSX_VCP_Driver.zip)
-* [Windows](https://www.silabs.com/Support%20Documents/Software/CP210x_Windows_Drivers.zip)
+   | Board              |
+   |--------------------|
+   | [WHITECAT ESP32 N1](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers)  | 
+   | [ESP32 CORE](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers)  | 
+   | [ESP32 THING](http://www.ftdichip.com/Drivers/VCP.htm)  | 
 
 ## How to set up
 
