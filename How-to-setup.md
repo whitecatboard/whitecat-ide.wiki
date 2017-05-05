@@ -8,7 +8,7 @@
    | [ESP32 CORE](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers)  | 
    | [ESP32 THING](http://www.ftdichip.com/Drivers/VCP.htm)  | 
 
-1. Install the Lua RTOS firmware on your board. Follow [this instructions](https://github.com/whitecatboard/Lua-RTOS-ESP32/blob/master/README.md) for it.
+1. Install the Lua RTOS firmware on your board. Follow [this instructions](https://github.com/whitecatboard/Lua-RTOS-ESP32/blob/master/README.md){:target="_blank"} for it.
 
 1. Install The Whitecat Create Agent. The Whitecat Create Agent is a small piece of software that runs on your computer, and allows the communication beetween a Lua RTOS device and The Whitecat IDE. This is needed because the IDE must perform many operations that needs to use your computer hardware, and the IDE is on the cloud!. The communication beetween the agent and the IDE is made using websockets.
 
