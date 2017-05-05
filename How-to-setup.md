@@ -17,6 +17,6 @@
       | [Windows](https://whitecatboard.org/downloads/agent/windows.zip) |
       | [Mac OS](https://whitecatboard.org/downloads/agent/osx.zip) |
 
-   * Ucompress the zip file and run the installer.
+   * Ucompress the zip file, run the installer, and follow the installer's instructions.
 
    
