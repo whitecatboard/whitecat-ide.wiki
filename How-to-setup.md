@@ -10,7 +10,13 @@
 
 1. Install The Whitecat Create Agent. The Whitecat Create Agent is a small piece of software that runs on your computer, and allows the communication beetween a Lua RTOS device and The Whitecat IDE. This is needed because the IDE must perform many operations that needs to use your computer hardware, and the IDE is on the cloud!. The communication beetween the agent and the IDE is made using websockets.
 
+   * First download the installation program for your platform:
+
    | Platform |
    |----------|
    | [Windows](https://whitecatboard.org/downloads/agent/windows.zip) |
    | [Mac OS](https://whitecatboard.org/downloads/agent/osx.zip) |
+
+   * Ucompress the zip file and run the installer
+
+   
