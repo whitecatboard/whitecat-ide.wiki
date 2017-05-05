@@ -27,4 +27,6 @@
 
    Go to the installation folder and run the create agent manually.
 
+   ![](https://git.whitecatboard.org/create-agent-1.png)
+
    **Note:** we are working to make the agent a system service and prevent it from having to be manually started.
