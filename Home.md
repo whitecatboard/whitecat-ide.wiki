@@ -1,2 +1,2 @@
 Basics:
-* [First Steps](https://github.com/whitecatboard/blockly-environment/wiki/First-Steps)
+* [How to setup](https://github.com/whitecatboard/blockly-environment/wiki/How-to-setup)
