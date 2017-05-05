@@ -25,7 +25,7 @@
 
 1. Run The Whitecat Create Agent. You need to run The Whitecat Create Agent if you want to work with your board from the IDE.
 
-   Go to the installation folder and run the create agent manually.
+   Go to the installation folder and run the create agent manually, that will be appear in your system tray.
 
    ![](http://git.whitecatboard.org/create-agent-1.png)
 
