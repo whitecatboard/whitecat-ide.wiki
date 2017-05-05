@@ -19,6 +19,6 @@
 
    * Ucompress the zip file, run the installer, and follow the installer's instructions.
 
-      Note: installer is not signed. You will probably receive a security notification when you run the installer. Please indicate that you want to run the program to continue with the installation. In next releases the installer will be signed.
+      **Note:** installer is not signed. You will probably receive a security notification when you run the installer. Please indicate that you want to run the program to continue with the installation. In next releases the installer will be signed.
 
    
