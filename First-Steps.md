@@ -12,5 +12,5 @@
 
    | Platform |
    |----------|
-   | (Windows)(https://whitecatboard.org/downloads/agent/windows.zip) |
-   | (Mac OS)(https://whitecatboard.org/downloads/agent/osx.zip) |
+   | [Windows](https://whitecatboard.org/downloads/agent/windows.zip) |
+   | [Mac OS](https://whitecatboard.org/downloads/agent/osx.zip) |
