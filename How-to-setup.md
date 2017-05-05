@@ -23,4 +23,8 @@
 
       **Note:** installer is not signed. You will probably receive a security notification when you run the installer. Please indicate that you want to run the program to continue with the installation. In next releases the installer will be signed.
 
-   
+1. Run The Whitecat Create Agent. You need to run The Whitecat Create Agent if you want to work with your board from the IDE.
+
+   Go to the installation folder and run the create agent manually.
+
+   **Note:** we are working to make the agent a system service and prevent it from having to be manually started.
