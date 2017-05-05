@@ -12,10 +12,10 @@
 
    * First download the installation program for your platform:
 
-   | Platform |
-   |----------|
-   | [Windows](https://whitecatboard.org/downloads/agent/windows.zip) |
-   | [Mac OS](https://whitecatboard.org/downloads/agent/osx.zip) |
+      | Platform |
+      |----------|
+      | [Windows](https://whitecatboard.org/downloads/agent/windows.zip) |
+      | [Mac OS](https://whitecatboard.org/downloads/agent/osx.zip) |
 
    * Ucompress the zip file and run the installer
 
