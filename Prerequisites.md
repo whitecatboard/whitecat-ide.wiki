@@ -9,3 +9,5 @@
 1. Install the Lua RTOS firmware on your board. Follow [this instructions](https://github.com/whitecatboard/Lua-RTOS-ESP32/blob/master/README.md#how-to-get-lua-rtos-firmware) for it.
 
 1. Install The Whitecat Create Agent. Follow [this instructions](https://github.com/whitecatboard/whitecat-create-agent/wiki#how-to-install) for it.
+
+1. Make sure that The Whitecat Create Agent is running. Remember that in Ubuntu you must start the agent manually after it's installation.
