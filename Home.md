@@ -4,4 +4,4 @@ Before using the IDE you need to follow this [instructions](https://github.com/w
 
 Sign in now and start to create ESP32 applications for Lua RTOS devices in an easy way:
 
-[https://ide.whitecatboard.org](https://ide.whitecatboard.org).
+[https://ide.whitecatboard.org](https://ide.whitecatboard.org)
