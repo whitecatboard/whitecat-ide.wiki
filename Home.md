@@ -2,6 +2,6 @@ Welcome to The Whitecat IDE, an online programming environment for [Lua RTOS](ht
 
 Before using the IDE you need to follow this [instructions](https://github.com/whitecatboard/blockly-environment/wiki/Prerequisites) and install the prerequisites.
 
-Sign in and start to create ESP32 applications for Lua RTOS devices in an easy way:
+Sign in now and start to create ESP32 applications for Lua RTOS devices in an easy way:
 
 [https://ide.whitecatboard.org](https://ide.whitecatboard.org).
