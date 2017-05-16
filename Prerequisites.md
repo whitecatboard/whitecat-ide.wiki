@@ -8,24 +8,4 @@
 
 1. Install the Lua RTOS firmware on your board. Follow [this instructions](https://github.com/whitecatboard/Lua-RTOS-ESP32/blob/master/README.md) for it.
 
-1. Install The Whitecat Create Agent. The Whitecat Create Agent is a small piece of software that runs on your computer, and allows the communication beetween a Lua RTOS device and The Whitecat IDE. This is needed because the IDE must perform many operations that needs to use your computer hardware, and the IDE is on the cloud!. The communication beetween the agent and the IDE is made using websockets.
-
-   * First download the installation program for your platform:
-
-      | Platform |
-      |----------|
-      | [Windows](https://whitecatboard.org/downloads/agent/windows.zip) |
-      | [Mac OS](https://whitecatboard.org/downloads/agent/osx.zip) |
-      | [Linux](https://whitecatboard.org/downloads/agent/linux.zip) |
-
-   * Ucompress the zip file, run the installer, and follow the installer's instructions.
-
-      **Note:** installer is not signed. You will probably receive a security notification when you run the installer. Please indicate that you want to run the program to continue with the installation. In next releases the installer will be signed.
-
-1. Run The Whitecat Create Agent. You need to run The Whitecat Create Agent if you want to work with your board from the IDE.
-
-   Go to the installation folder and run the create agent manually, that will be appear in your system tray.
-
-   ![](http://git.whitecatboard.org/create-agent-1.png)
-
-   **Note:** we are working to make the agent a system service and prevent it from having to be manually started.
+1. Install The Whitecat Create Agent. Follow [this instructions](https://github.com/whitecatboard/whitecat-create-agent/wiki#how-to-install) for it.
