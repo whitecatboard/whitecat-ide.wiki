@@ -6,6 +6,6 @@
    | [ESP32 CORE](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers)  | 
    | [ESP32 THING](http://www.ftdichip.com/Drivers/VCP.htm)  | 
 
-1. Install the Lua RTOS firmware on your board. Follow [this instructions](https://github.com/whitecatboard/Lua-RTOS-ESP32/blob/master/README.md) for it.
+1. Install the Lua RTOS firmware on your board. Follow [this instructions](https://github.com/whitecatboard/Lua-RTOS-ESP32/blob/master/README.md#how-to-get-lua-rtos-firmware) for it.
 
 1. Install The Whitecat Create Agent. Follow [this instructions](https://github.com/whitecatboard/whitecat-create-agent/wiki#how-to-install) for it.
