@@ -17,3 +17,5 @@ If you can't see this icon, check if the agent is installed:
 | Ubuntu | Mac OS | Windows |
 |--------|--------|---------|
 | | 1. Open finder<br>2. Search for The Whitecat Create Agent Folder<br>3. If folder exist, open it<br>4. Click The Whitecat Create Agent icon for launch the agent<br>5. If folder doesn't exists, the agent is not installed| |
+
+If the agent is not installed follow [this instructions](https://github.com/whitecatboard/whitecat-create-agent/wiki#how-to-install) for install it.
