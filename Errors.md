@@ -11,3 +11,5 @@ When the agent is running The Whitecat's icon appears in the system try:
 | ![](http://git.whitecatboard.org/linux-install-5.png) | ![](http://git.whitecatboard.org/osx-install-9.png) | ![](http://git.whitecatboard.org/win-install-5.png) |
 
 If you can see this icon clic Restart agent.
+
+If you can't see this icon, check if the agent is installed:
