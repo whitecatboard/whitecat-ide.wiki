@@ -14,13 +14,13 @@ If you can see this icon clic Restart agent.
 
 If you can't see this icon, check if the agent is installed:
 
-Ubuntu:
+**Ubuntu:**
 
 1. Check if the Whitecat's icon is in your desktop, and click for launch the agent.
 1. If icon is not present click Search and enter The Whitecat Create Agent, if finded click the Whitecat's icon for launch the agent.
 1. If nothing is found, the agent is not installed.
 
-Mac OS:
+**Mac OS:**
 
 1. Open finder.
 1. Search for The Whitecat Create Agent Folder.
@@ -28,7 +28,7 @@ Mac OS:
 1. Click The Whitecat Create Agent icon for launch the agent.
 1. If folder doesn't exists, the agent is not installed.
 
-Windows:
+**Windows:**
 
 1. Click Start.
 1. Search for The Whitecat Create Agent application.
