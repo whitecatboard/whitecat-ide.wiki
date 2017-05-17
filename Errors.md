@@ -4,7 +4,7 @@
 
 If this error is shown it indicates that The Whitecat Create Agent is not running or is not installed.
 
-When the agent is running The Whitecat's icon appears in the system try:
+When the agent is running the Whitecat's icon appears in the system try:
 
 | Ubuntu | Mac OS | Windows |
 |--------|--------|---------|
