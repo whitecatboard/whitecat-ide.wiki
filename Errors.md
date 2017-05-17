@@ -13,3 +13,7 @@ When the agent is running the Whitecat's icon appears in the system try:
 If you can see this icon clic Restart agent.
 
 If you can't see this icon, check if the agent is installed:
+
+| Ubuntu | Mac OS | Windows |
+|--------|--------|---------|
+| | Open finder<br>Search for The Whitecat Create Agent Folder| |
