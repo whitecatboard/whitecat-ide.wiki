@@ -35,4 +35,4 @@ If you can't see this icon, check if the agent is installed:
 1. If the application is present, click the Whitecat icon for launch the agent.
 1. If the applications is not present, the agent is not installed.
 
-If the agent is not installed follow [this instructions](https://github.com/whitecatboard/whitecat-create-agent/wiki#how-to-install) for install it.
+If the agent is not installed follow [this instructions](https://github.com/whitecatboard/whitecat-create-agent/wiki/How-to-install) for install it.
