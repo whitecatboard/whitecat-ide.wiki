@@ -16,4 +16,5 @@ If you can't see this icon, check if the agent is installed:
 
 | Ubuntu | Mac OS | Windows |
 |--------|--------|---------|
-| | * Open finder<br> * Search for The Whitecat Create Agent Folder| |
+| | * Open finder<br>
+* Search for The Whitecat Create Agent Folder| |
