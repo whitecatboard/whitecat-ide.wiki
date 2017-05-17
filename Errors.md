@@ -1,3 +1,11 @@
 # Can't connect to agent
 
 ![Can't connect to agent](http://git.whitecatboard.org/cannot-connect-to-agent.png)
+
+If this error is shown it indicates that The Whitecat Create Agent is not running or not installed.
+
+When the agent is running The Whitecat's icon appears in the system try:
+
+| Ubuntu | Mac OS | Windows |
+|--------|--------|---------|
+| | | ![](http://git.whitecatboard.org/win-install-5.png) |
