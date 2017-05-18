@@ -2,4 +2,7 @@
 
 ![No board attached](http://git.whitecatboard.org/board-not-attached.png)
 
-If this error is shown it indicates that The Whitecat Create Agent failed to detect the board.
+If this error is shown it indicates that The Whitecat Create Agent failed to detect the board. In this case check the following:
+
+* The board is really connected to your computer through an USB cord. Check connections on both sides.
+* The USB cord is in good condition.
