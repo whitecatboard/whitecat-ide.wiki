@@ -6,7 +6,7 @@ If this error is shown it indicates that The Whitecat Create Agent failed to det
 
 * The board is really connected to your computer through an USB cord. Check connections on both sides.
 * The USB cord is in good condition.
-* Restart the White Cat Create Agent. Search for the Whitecat's icon in the systray an click Restart option.
+* Restart the Whitecat Create Agent. Search for the Whitecat's icon in the systray an click Restart option.
 
    | Ubuntu | Mac OS | Windows |
    |--------|--------|---------|
