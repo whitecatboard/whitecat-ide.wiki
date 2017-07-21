@@ -4,10 +4,7 @@
 
 If this error is shown it indicates that The Whitecat Create Agent failed to detect the board. In this case check the following:
 
-* Check if you have installed the prerequisites needed:
-
-
- 
+* Check if you have installed the [prerequisites](https://github.com/whitecatboard/whitecat-ide/wiki/Prerequisites) needed. Take special attention if your computer needs to install drivers for your board USB2SERIAL adapter.
 * Wait 10 seconds. When you plug an USB device, your computer's operating system can take a while for detect the device and start the drivers.
 * The board is really connected to your computer through an USB cord. Check connections on both sides.
 * The USB cord is in good condition.
