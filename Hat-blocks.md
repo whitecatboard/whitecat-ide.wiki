@@ -16,6 +16,6 @@ Each hat block has a different method for getting activated. For example:
 
 ## Example
 
-The following example turn on a led when the board starts:
+The following example turns on a led when the board starts:
 
 ![Can't connect to agent](http://git.whitecatboard.org/hat-block-example.png)
