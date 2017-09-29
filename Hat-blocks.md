@@ -6,13 +6,15 @@ Hat blocks are shaped so no blocks can go on top or bottom of them. This is the 
 
 ![Hat block](http://git.whitecatboard.org/hat-block.png)
 
-# Use
+## Use
 
 Each hat block has a different method for getting activated. For example:
 
 * Active when the board starts
 * Active when a message is received
 * Active at regular time intervals
+
+## Example
 
 The following example turn on a led when the board starts:
 
