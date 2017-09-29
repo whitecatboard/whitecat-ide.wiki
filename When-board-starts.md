@@ -1,7 +1,13 @@
-This block is activated when the board is started.
+This block is activated when the board is started. Any other hat blocks are not activated until the block ends, or another block is activated explicitly by it.
 
 ## Shape
 
 ![Hat block](http://git.whitecatboard.org/when-board-starts.png)
 
 ## Use
+
+Typically this block is used for:
+
+* Initialize the global variables and data structures.
+* Initialize the hardware.
+* Synchronize the activation of the hat blocks. 
