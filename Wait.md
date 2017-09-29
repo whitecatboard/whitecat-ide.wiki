@@ -6,4 +6,4 @@ This block interrupts the execution of the current script for an amount of time.
 
 ## Example
 
-![Wait block example](http://git.whitecatboard.org/wait.png)
+![Wait block example](http://git.whitecatboard.org/wait-example.png)
