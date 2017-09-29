@@ -2,3 +2,4 @@ This block is always active, and executes the script in an infinite loop, so whe
 
 ## Shape
 
+![Forever block](http://git.whitecatboard.org/forever.png)
