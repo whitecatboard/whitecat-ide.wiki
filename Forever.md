@@ -6,4 +6,6 @@ This block is always active, and executes its script in an infinite loop, so whe
 
 ## Example
 
+The following example blinks a led every 100 milliseconds:
+
 ![Forever block example](http://git.whitecatboard.org/forever-example.png)
