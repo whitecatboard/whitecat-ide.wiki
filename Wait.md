@@ -1,4 +1,6 @@
-This block is a [control block](https://github.com/whitecatboard/whitecat-ide/wiki/Control-blocks) that interrupts the execution of the current script for an amount of time. The amount of time can be expressed in microseconds, milliseconds, and seconds.
+This block is a [control block](https://github.com/whitecatboard/whitecat-ide/wiki/Control-blocks) that interrupts the execution of the current script for an amount of time.
+
+The amount of time can be expressed in microseconds, milliseconds, and seconds.
 
 ## Shape
 
