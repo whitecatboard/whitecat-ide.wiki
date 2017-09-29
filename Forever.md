@@ -6,6 +6,6 @@ This block is a [hat block](https://github.com/whitecatboard/whitecat-ide/wiki/H
 
 ## Example
 
-The following example blinks a led every 100 milliseconds:
+The following example blinks a led every 100 milliseconds.
 
 ![Forever block example](http://git.whitecatboard.org/forever-example.png)
