@@ -8,7 +8,7 @@ Hat blocks are shaped so no blocks can go on top or bottom of them. This is the 
 
 ## Use
 
-Each hat block has a different method for getting activated. For example:
+Each hat block has a different method to get active. For example:
 
 * Active when the board starts
 * Active when a message is received
