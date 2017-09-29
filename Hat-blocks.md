@@ -14,6 +14,6 @@ Hat blocks are shaped so no blocks can go on top or bottom of them. This is the 
 
 ## Example
 
-The following example turns on a led when the board starts:
+The following example turns on a led when the board starts.
 
 ![Can't connect to agent](http://git.whitecatboard.org/hat-block-example.png)
