@@ -6,4 +6,6 @@ This block interrupts the execution of the current script for an amount of time.
 
 ## Example
 
+The following example GPIO14 is inited to 0 when the board starts and then generates a 10 microseconds pulse on GPIO14.
+
 ![Wait block example](http://git.whitecatboard.org/wait-example.png)
