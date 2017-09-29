@@ -2,7 +2,7 @@ This block is activated when the board is started. Any other hat blocks are not 
 
 ## Shape
 
-![Hat block](http://git.whitecatboard.org/when-board-starts.png)
+![When board starts block](http://git.whitecatboard.org/when-board-starts.png)
 
 ## Use
 
