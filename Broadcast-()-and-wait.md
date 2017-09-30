@@ -5,3 +5,5 @@ This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is an [Ev
 ![Forever block](http://git.whitecatboard.org/broadcast-and-wait.png)
 
 ## Example
+
+![Broadcast and wait example](http://git.whitecatboard.org/broadcast-and-wait-example.png)
