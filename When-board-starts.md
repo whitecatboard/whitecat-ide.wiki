@@ -9,3 +9,9 @@ Typically this block is used for:
 ## Shape
 
 ![When board starts block](http://git.whitecatboard.org/when-board-starts.png)
+
+## Example
+
+In the following example GPIO14 is inited to low value when the board starts, and then generates a 10 microseconds pulse on GPIO14.
+
+![Wait block example](http://git.whitecatboard.org/wait-example.png)
