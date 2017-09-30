@@ -1,0 +1,1 @@
+A script is a collection or stack of blocks that all interlock with one another.
