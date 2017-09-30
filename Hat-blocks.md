@@ -1,4 +1,4 @@
-A Hat Block, is a [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) that is designed to start a [script](https://github.com/whitecatboard/whitecat-ide/wiki/Script) in parallel, so more than one Hat [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) can be active at the same time.
+A Hat Block, is a [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) that is designed to start a [script](https://github.com/whitecatboard/whitecat-ide/wiki/Script) in parallel, so more than one Hat block can be active at the same time.
 
 Each Hat block has a different method to get active. For example:
 
