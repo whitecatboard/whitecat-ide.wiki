@@ -1,3 +1,3 @@
-Events blocks are used to sense [event](https://github.com/whitecatboard/whitecat-ide/wiki/Event), which trigger [scripts](https://github.com/whitecatboard/whitecat-ide/wiki/Script) to run. Event blocks are essential for every project: without the [Hat blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Hat-Block) from this category, a project would not be able to begin.
+Events blocks are used to sense [event](https://github.com/whitecatboard/whitecat-ide/wiki/Event), which trigger [scripts](https://github.com/whitecatboard/whitecat-ide/wiki/Script) to run. Event blocks are essential for every project: without the [Hat blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Hat-block) from this category, a project would not be able to begin.
 
 ## Lis of event blocks
