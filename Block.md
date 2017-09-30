@@ -1,0 +1,1 @@
+Blocks are puzzle-piece shapes that are used to create cod. The blocks connect to each other like a jigsaw puzzle, where each data type (event, command, reported value, reported boolean, or script end) has its own shape and a specially shaped slot for it to be inserted into — this prevents syntax errors. Series of connected blocks are called scripts.
