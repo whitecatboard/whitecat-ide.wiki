@@ -6,4 +6,10 @@ This block is an [Event block](https://github.com/whitecatboard/whitecat-ide/wik
 
 ## Example
 
+In the following example:
+
+* The top When I receive () block waits for a broadcast on the "alarm on" event. When the event is broadcasted a buzzer is activated.
+
+* The bottom When I receive () block waits for a broadcast on the "alarm off" event. When the event is broadcasted a buzzer is deactivated.
+
 ![Forever block](http://git.whitecatboard.org/when-i-receive-example.png)
