@@ -12,6 +12,13 @@ Hat blocks are shaped so no blocks can go on top or bottom of them. This is the 
 
 ![Hat block](http://git.whitecatboard.org/hat-block.png)
 
+## List of Hat blocks
+
+   * [When board starts](https://github.com/whitecatboard/whitecat-ide/wiki/When-board-starts)
+   * [Forever](https://github.com/whitecatboard/whitecat-ide/wiki/Forever)
+   * [Every () (unit)](https://github.com/whitecatboard/whitecat-ide/wiki/Every-()-(unit))
+   * [When I receive ()](https://github.com/whitecatboard/whitecat-ide/wiki/When-I-receive-())
+
 ## Example
 
 The following example turns on a led when the board starts.
