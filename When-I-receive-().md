@@ -12,4 +12,4 @@ In the following example:
 
 * The bottom When I receive () block waits for a broadcast on the "alarm off" event. When the event is broadcasted a buzzer is deactivated.
 
-![Forever block](http://git.whitecatboard.org/when-i-receive.png)
+![Forever block](http://git.whitecatboard.org/when-i-receive-example.png)
