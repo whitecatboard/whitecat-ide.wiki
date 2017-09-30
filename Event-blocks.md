@@ -4,3 +4,4 @@ Events blocks are used to sense [event](https://github.com/whitecatboard/whiteca
 
 * [When I receive ()](https://github.com/whitecatboard/whitecat-ide/wiki/When-I-receive-())
 * [Broadcast ()](https://github.com/whitecatboard/whitecat-ide/wiki/Broadcast-())
+* [Broadcast () and wait](https://github.com/whitecatboard/whitecat-ide/wiki/Broadcast-()-and-wait)
