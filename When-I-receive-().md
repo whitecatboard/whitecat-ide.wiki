@@ -5,3 +5,5 @@ This block is an [Event block](https://github.com/whitecatboard/whitecat-ide/wik
 ![Forever block](http://git.whitecatboard.org/when-i-receive.png)
 
 ## Example
+
+![Forever block](http://git.whitecatboard.org/when-i-receive-example.png)
