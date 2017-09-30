@@ -1,6 +1,6 @@
-A hat Block, is a block that is designed to start a script in parallel, so more than one hat block can be active at the same time.
+A Hat Block, is a [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) that is designed to start a [script](https://github.com/whitecatboard/whitecat-ide/wiki/Script) in parallel, so more than one Hat [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) can be active at the same time.
 
-Each hat block has a different method to get active. For example:
+Each Hat block has a different method to get active. For example:
 
 * Active when the board starts
 * Active when a message is received
@@ -8,7 +8,7 @@ Each hat block has a different method to get active. For example:
 
 ## Shape
 
-Hat blocks are shaped so no blocks can go on top or bottom of them. This is the general shape for a hat block:
+Hat blocks are shaped so no blocks can go on top or bottom of them. This is the general shape for a Hat block:
 
 ![Hat block](http://git.whitecatboard.org/hat-block.png)
 
