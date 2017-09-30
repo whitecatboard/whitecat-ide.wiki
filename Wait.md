@@ -8,6 +8,6 @@ The amount of time can be expressed in microseconds, milliseconds, and seconds.
 
 ## Example
 
-The following example GPIO14 is inited to 0 when the board starts and then generates a 10 microseconds pulse on GPIO14.
+In the following example GPIO14 is inited to 0 when the board starts and then generates a 10 microseconds pulse on GPIO14.
 
 ![Wait block example](http://git.whitecatboard.org/wait-example.png)
