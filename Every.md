@@ -8,4 +8,4 @@ This block is a [hat block](https://github.com/whitecatboard/whitecat-ide/wiki/H
 
 The following example blinks a led every 50 milliseconds.
 
-![Forever block example](http://git.whitecatboard.org/every-example.png)
+![Every block example](http://git.whitecatboard.org/every-example.png)
