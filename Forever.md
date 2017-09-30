@@ -1,4 +1,4 @@
-This block is a [hat block](https://github.com/whitecatboard/whitecat-ide/wiki/Hat-blocks) that always it is active, and executes its script in an infinite loop, so when the script ends it is executed again.
+This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Hat block](https://github.com/whitecatboard/whitecat-ide/wiki/Hat-blocks) that always it is active, and executes its [script](https://github.com/whitecatboard/whitecat-ide/wiki/Script) in an infinite loop, so when the script ends it is executed again.
 
 ## Shape
 
