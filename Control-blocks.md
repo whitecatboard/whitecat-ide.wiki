@@ -1,3 +1,4 @@
+Control blocks are the blocks that control scripts.
 
 ## List of control blocks
 
