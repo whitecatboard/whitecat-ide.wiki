@@ -1,1 +1,6 @@
 Blocks are puzzle-piece shapes that are used to create a program. The blocks connect to each other like a jigsaw puzzle, where each of them has its own shape and a specially shaped slot for it to be inserted into and make the connections. A series of connected blocks are called [scripts](https://github.com/whitecatboard/whitecat-ide/wiki/Script) and forms a program.
+
+Blocks are organised in categories:
+
+* [Event blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Event-blocks)
+* [Control blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Control-blocks)
