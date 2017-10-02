@@ -18,9 +18,3 @@ Hat blocks are shaped so no blocks can go on top or bottom of them. This is the 
    * [Forever](https://github.com/whitecatboard/whitecat-ide/wiki/Forever)
    * [Every () (unit)](https://github.com/whitecatboard/whitecat-ide/wiki/Every-()-(unit))
    * [When I receive ()](https://github.com/whitecatboard/whitecat-ide/wiki/When-I-receive-())
-
-## Example
-
-The following example turns on a led when the board starts.
-
-![Can't connect to agent](http://git.whitecatboard.org/hat-block-example.png)
