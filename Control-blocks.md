@@ -2,6 +2,10 @@ Control [blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Block) are t
 
 ## List of control blocks
 
+   **Loops blocks:**
+
+   * [Repeat () times](https://github.com/whitecatboard/whitecat-ide/wiki/Repeat-()-times)
+
    **Delay blocks:**
 
    * [Wait () (unit)](https://github.com/whitecatboard/whitecat-ide/wiki/Wait-()-(unit))
