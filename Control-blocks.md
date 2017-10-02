@@ -1,4 +1,4 @@
-Control blocks are the blocks that control scripts.
+Control [blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Block) are the blocks that control [scripts](https://github.com/whitecatboard/whitecat-ide/wiki/Script).
 
 ## List of control blocks
 
