@@ -2,8 +2,5 @@ This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is an [Ev
 
 ## Shape
 
-![Forever block](http://git.whitecatboard.org/broadcast.png)
+![Broadcast block](http://git.whitecatboard.org/broadcast.png)
 
-## Example
-
-![Broadcast example](http://git.whitecatboard.org/broadcast-example.png)
