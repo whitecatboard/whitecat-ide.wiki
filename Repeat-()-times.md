@@ -1,4 +1,4 @@
-The Repeat () [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Control block](https://github.com/whitecatboard/whitecat-ide/wiki/Control-blocks). Blocks held inside this block will loop a given amount of times, before allowing the script to continue.
+The Repeat () [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Control block](https://github.com/whitecatboard/whitecat-ide/wiki/Control-blocks) that loop a given amount of times its [script](https://github.com/whitecatboard/whitecat-ide/wiki/Scripy), before allowing to continue.
 
 ## Shape
 
