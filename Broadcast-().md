@@ -6,3 +6,4 @@ This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is an [Ev
 
 ## Example
 
+![Broadcast example](http://git.whitecatboard.org/broadcast-example.png)
