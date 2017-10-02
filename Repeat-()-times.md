@@ -2,4 +2,4 @@ The Repeat () [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) 
 
 ## Shape
 
-![Repeat block](https://github.com/whitecatboard/whitecat-ide/wiki/repeat-times.png)
+![Repeat block](http://git.whitecatboard.org/repeat-times.png)
