@@ -5,9 +5,3 @@ When the CPU is in the sleep mode, the majority of the CPU resources are power-o
 ## Shape
 
 ![Forever block](http://git.whitecatboard.org/sleep.png)
-
-## Example
-
-In the following example a LoRa WAN frame is send, and then puts the CPU in the sleep mode for 60 seconds.
-
-![Wait block example](http://git.whitecatboard.org/sleep-example.png)
