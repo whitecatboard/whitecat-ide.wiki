@@ -5,9 +5,3 @@ The amount of time can be expressed in microseconds, milliseconds, and seconds.
 ## Shape
 
 ![Forever block](http://git.whitecatboard.org/wait.png)
-
-## Example
-
-In the following example a 10 microseconds pulse is generated on GPIO14.
-
-![Wait block example](http://git.whitecatboard.org/wait-example.png)
