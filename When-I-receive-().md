@@ -2,5 +2,5 @@ This block is an [Event block](https://github.com/whitecatboard/whitecat-ide/wik
 
 ## Shape
 
-![Forever block](http://git.whitecatboard.org/when-i-receive.png)
+![Forever block](http://git.whitecatboard.org/shape_when_i_receive_en.png)
 
