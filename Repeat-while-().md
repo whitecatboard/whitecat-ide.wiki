@@ -2,4 +2,4 @@ The Repeat while () [block](https://github.com/whitecatboard/whitecat-ide/wiki/B
 
 ## Shape
 
-![Repeat block](http://git.whitecatboard.org/repeat-while.png)
+![Repeat block](http://git.whitecatboard.org/shape_controls_whileUntil_en.png)
