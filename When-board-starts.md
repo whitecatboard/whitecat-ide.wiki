@@ -8,5 +8,5 @@ Typically this block is used for:
 
 ## Shape
 
-![When board starts block](http://git.whitecatboard.org/shape_when_board_starts.png)
+![When board starts block](http://git.whitecatboard.org/shape_when_board_starts_en.png)
 
