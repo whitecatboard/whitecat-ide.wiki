@@ -2,5 +2,5 @@ This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is an [Ev
 
 ## Shape
 
-![Broadcast and wait block](http://git.whitecatboard.org/broadcast-and-wait.png)
+![Broadcast and wait block](http://git.whitecatboard.org/shape_broadcast_and_wait_en.png)
 
