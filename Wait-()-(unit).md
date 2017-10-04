@@ -4,4 +4,4 @@ The amount of time can be expressed in microseconds, milliseconds, and seconds.
 
 ## Shape
 
-![Forever block](http://git.whitecatboard.org/wait.png)
+![Forever block](http://git.whitecatboard.org/shape_wait_for_en.png)
