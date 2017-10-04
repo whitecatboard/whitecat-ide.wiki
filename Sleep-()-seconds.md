@@ -4,4 +4,4 @@ When the CPU is in the sleep mode, the majority of the CPU resources are power-o
 
 ## Shape
 
-![Forever block](http://git.whitecatboard.org/sleep.png)
+![Forever block](http://git.whitecatboard.org/shape_cpu_sleep_en.png)
