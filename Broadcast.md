@@ -2,4 +2,4 @@ A broadcast is a message that is sent through the program, activating receiving 
 
 Broadcasts are useful in games and animations, as they trigger specific scripts. They are similar to events, which are scripts triggered when certain actions, like mouse moves or key presses, are performed.
 
-(https://ide.whitecatboard.org/view.php?type=when_i_receive&lang=en)
+[](https://ide.whitecatboard.org/view.php?type=when_i_receive&lang=en)
