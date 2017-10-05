@@ -5,3 +5,9 @@ When this block is active the GPIO is configured as input with pull-up enabled.
 ## Shape
 
 ![](http://git.whitecatboard.org/shape_getdigitalpin_en.png)
+
+## Example
+
+In this example if a led is connected to GPIO26, the led blinks every 50 milliseconds.
+
+![](http://git.whitecatboard.org/example_9c4a9fd-a9e5-11e7-862f-363031333461_en.png)
