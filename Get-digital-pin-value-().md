@@ -10,4 +10,9 @@ When this block is active the GPIO is configured as input with pull-up enabled.
 
 In this example a led is turned off if a switch is pushed, and turned on if the switch is released.
 
+Instructions:
+
+* Connect a switch to GPIO25
+* Connect a led to GPIO26
+
 ![](http://git.whitecatboard.org/example_f9c4a9fd-a9e5-11e7-862f-363031333461_en.png)
