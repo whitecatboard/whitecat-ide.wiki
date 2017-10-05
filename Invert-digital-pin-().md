@@ -16,4 +16,4 @@ Instructions:
 
 ![](http://git.whitecatboard.org/example_da285c81-a9e0-11e7-862f-363031333461_en.png)
 
-[Run](https://ide.whitecatboard.org/?file=da285c81-a9e0-11e7-862f-363031333461&laguagePreferences=en) this example in The Whitecat IDE.
+[Run](https://ide.whitecatboard.org/?file=da285c81-a9e0-11e7-862f-363031333461) this example in The Whitecat IDE.
