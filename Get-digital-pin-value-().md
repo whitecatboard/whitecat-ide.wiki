@@ -17,4 +17,4 @@ Instructions:
 
 ![](http://git.whitecatboard.org/example_f9c4a9fd-a9e5-11e7-862f-363031333461_en.png)
 
-[Run](https://ide.whitecatboard.org/?file=f9c4a9fd-a9e5-11e7-862f-363031333461&laguagePreferences=en) this example in The Whitecat IDE.
+[Run](https://ide.whitecatboard.org/?file=f9c4a9fd-a9e5-11e7-862f-363031333461&laguagePreferences=en){:target="_blank"} this example in The Whitecat IDE.
