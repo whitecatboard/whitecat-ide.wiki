@@ -8,4 +8,4 @@ When this block is active the GPIO is configured as output.
 
 ## Example
 
-![](http://git.whitecatboard.org/_da285c81-a9e0-11e7-862f-363031333461_en.png)
+![](http://git.whitecatboard.org/example_da285c81-a9e0-11e7-862f-363031333461_en.png)
