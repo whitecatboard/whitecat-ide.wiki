@@ -15,3 +15,5 @@ Instructions:
 * Connect a led to GPIO26
 
 ![](http://git.whitecatboard.org/example_36b608fd-a9dd-11e7-862f-363031333461_en.png)
+
+[Run](https://ide.whitecatboard.org/?file=36b608fd-a9dd-11e7-862f-363031333461&laguagePreferences=en) this example in The Whitecat IDE.
