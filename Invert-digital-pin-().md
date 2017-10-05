@@ -1,0 +1,5 @@
+This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is an [Input / Output block](https://github.com/whitecatboard/whitecat-ide/wiki/Input---Output-blocks) that invert the current logic value of a GPIO to its inverse value, this is Low if current value is High and High if current value is Low.
+
+## Shape
+
+![](http://git.whitecatboard.org/shape_invertdigitalpin_en.png)
