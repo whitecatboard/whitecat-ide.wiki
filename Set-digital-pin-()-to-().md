@@ -8,6 +8,10 @@ When this block is active the GPIO is configured as output.
 
 ## Example
 
-In this example if a led is connected to GPIO26, the led blinks every 50 milliseconds.
+In this example if a led is blinked every 50 milliseconds.
+
+Instructions:
+
+* Connect a led to GPIO26
 
 ![](http://git.whitecatboard.org/example_36b608fd-a9dd-11e7-862f-363031333461_en.png)
