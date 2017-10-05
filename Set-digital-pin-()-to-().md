@@ -1,6 +1,6 @@
 This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is an [Input / Output block](https://github.com/whitecatboard/whitecat-ide/wiki/Input---Output-blocks) that set a GPIO to an specified logic level value, this is High or Low.
 
-## Uses examples
+## Use examples
 
 * Turn on / off a relay
 * Turn on / off a led
