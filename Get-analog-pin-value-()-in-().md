@@ -1,4 +1,4 @@
-This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is an [Input / Output block](https://github.com/whitecatboard/whitecat-ide/wiki/Input---Output-blocks) and a [Reporter block](https://github.com/whitecatboard/whitecat-ide/wiki/Reporter-blocks) that reports the current analog value of a GPIO. The analog value can obtained in milli volts, or in raw value.
+This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is an [Input / Output block](https://github.com/whitecatboard/whitecat-ide/wiki/Input---Output-blocks) and a [Reporter block](https://github.com/whitecatboard/whitecat-ide/wiki/Reporter-blocks) that reports the current analog value of a GPIO. The analog value can be obtained in millivolts, or in raw value.
 
 When this block is active the GPIO is configured as analog input.
 
