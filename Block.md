@@ -4,7 +4,7 @@ Blocks are organised in categories:
 
 * [Event blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Event-blocks)
 * [Control blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Control-blocks)
-
+* [Input / Output blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Input---Output-blocks)
 * Communications
   * [CAN blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Can-blocks)
   * [I2C blocks](https://github.com/whitecatboard/whitecat-ide/wiki/I2C-blocks)
