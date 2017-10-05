@@ -4,6 +4,5 @@
    * [Start condition for ()](https://github.com/whitecatboard/whitecat-ide/wiki/Start-condition-for-())
    * [Stop condition for ()](https://github.com/whitecatboard/whitecat-ide/wiki/Stop-condition-for-())
    * [Set address for () () for ()](https://github.com/whitecatboard/whitecat-ide/wiki/Set-address-for-()-()-for-())
-   * [Read from () to (https://github.com/whitecatboard/whitecat-ide/wiki/Read-from-()-to-())
-]()
+   * [Read from () to ()](https://github.com/whitecatboard/whitecat-ide/wiki/Read-from-()-to-())
    * [Write to () ()](https://github.com/whitecatboard/whitecat-ide/wiki/Write-to-()-())
