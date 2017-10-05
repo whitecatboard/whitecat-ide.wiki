@@ -8,6 +8,6 @@ When this block is active the GPIO is configured as input with pull-up enabled.
 
 ## Example
 
-In this example if a led is connected to GPIO26, the led blinks every 50 milliseconds.
+In this example a led is turned off if a switch is pushed, and turned on if the switch is released.
 
 ![](http://git.whitecatboard.org/example_f9c4a9fd-a9e5-11e7-862f-363031333461_en.png)
