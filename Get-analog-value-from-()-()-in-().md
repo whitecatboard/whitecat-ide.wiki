@@ -6,7 +6,7 @@ This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is an [In
 
 ## Example
 
-In this example a potentiometer is attached to an external ADC channel, and every 0.5 seconds the analog value is read and displayed on the console in millivolts and in raw value. The internal ADC module (12 bits of resolution) is used, so the raw value goes from 0 to 4095.
+In this example a potentiometer is attached to an external ADC channel, and every 0.5 seconds the analog value is read and displayed on the console in millivolts and in raw value.
 
 Move the potentiometer clockwise or counterclockwise and see the changes.
 
