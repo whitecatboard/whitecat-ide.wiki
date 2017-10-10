@@ -16,6 +16,6 @@ Instructions:
 
 * Connect a potentiometer to GPIO32
 
-![](http://git.whitecatboard.org/c87ac2fc-ae13-11e7-862f-363031333461_en.png)
+![](http://git.whitecatboard.org/example_sc87ac2fc-ae13-11e7-862f-363031333461_en.png)
 
 [Run](https://ide.whitecatboard.org/?file=c87ac2fc-ae13-11e7-862f-363031333461) this example in The Whitecat IDE.
