@@ -5,3 +5,4 @@ Events [blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Block) are us
 * [When I receive ()](https://github.com/whitecatboard/whitecat-ide/wiki/When-I-receive-())
 * [Broadcast ()](https://github.com/whitecatboard/whitecat-ide/wiki/Broadcast-())
 * [Broadcast () and wait](https://github.com/whitecatboard/whitecat-ide/wiki/Broadcast-()-and-wait)
+* [When digital pin () changes at ()](https://github.com/whitecatboard/whitecat-ide/wiki/When-digital-pin-()-changes-at-())
