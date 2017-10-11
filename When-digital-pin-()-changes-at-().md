@@ -1,4 +1,10 @@
-This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is an [Input / Output block](https://github.com/whitecatboard/whitecat-ide/wiki/Input---Output-blocks) and an [Event block](https://github.com/whitecatboard/whitecat-ide/wiki/Event-blocks) that is activated when the logical level of a specified pin changes.
+This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is an [Input / Output block](https://github.com/whitecatboard/whitecat-ide/wiki/Input---Output-blocks) and an [Event block](https://github.com/whitecatboard/whitecat-ide/wiki/Event-blocks) that is activated when the logical level of a specified pin changes. The change condition can be either:
+
+* Positive edge: this is a low to high transition.
+* Negative edge: this is a high to low transition.
+* Low level: this is when level is low.
+* High level: this is when level is high.
+* Any edge: this is a low to high transition, or a high to low transition.
 
 ## Shape
 
