@@ -5,3 +5,4 @@
 * [Get digital pin value ()](https://github.com/whitecatboard/whitecat-ide/wiki/Get-digital-pin-value-())
 * [Get analog pin value () in ()](https://github.com/whitecatboard/whitecat-ide/wiki/Get-analog-pin-value-()-in-())
 * [Get analog value from () () in ()](https://github.com/whitecatboard/whitecat-ide/wiki/Get-analog-value-from-()-()-in-())
+* [Set PWM pin () to frequency () hertzs and duty () %](Set-PWM-pin-()-to-frequency-()-hertzs-and-duty-()-%25)
