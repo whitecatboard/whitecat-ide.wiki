@@ -1,3 +1,3 @@
-This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Network block](https://github.com/whitecatboard/whitecat-ide/wiki/Network-blocks) that stops the Wi-Fi.
+This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Network block](https://github.com/whitecatboard/whitecat-ide/wiki/Network-blocks) that stops the Wi-Fi. It's a good practice to stop the Wi-Fi when is not required for power saving.
 
 ## Shape
