@@ -1,0 +1,11 @@
+MQTT must be configured before using any [MQTT block](https://github.com/whitecatboard/whitecat-ide/wiki/MQTT-blocks). In the setup process you must provide the credentials required by the MQTT broker to be used in MQTT communications.
+
+The MQTT configuration is done pressing the Configure client button in the MQTT category:
+
+<kbd>![](http://git.whitecatboard.org/mqtt_setup_button_en.png)</kbd>
+
+You will see the following window to configure MQTT:
+
+<kbd>![](http://git.whitecatboard.org/mqtt_setup_en.png)</kbd>
+
+Enter the MQTT broker credentials and press the Configure button to configure MQTT.
