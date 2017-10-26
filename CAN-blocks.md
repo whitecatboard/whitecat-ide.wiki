@@ -1,3 +1,5 @@
+A Controller Area Network (CAN bus) is a vehicle bus standard designed to allow MCUs and devices to communicate with each other in applications without a host computer. It is a message-based protocol, designed originally for multiplex electrical wiring within automobiles, but is also used in many other contexts.
+
 ## List of CAN blocks
 
    * [Set speed for () to () Kbps](https://github.com/whitecatboard/whitecat-ide/wiki/Set-speed-for-()-to-()-Kbps)
