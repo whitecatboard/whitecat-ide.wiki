@@ -4,5 +4,5 @@ Network [blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Block) are t
 
    **Wi-Fi:**
 
-   * [Start Wi-Fi](https://github.com/whitecatboard/whitecat-ide/wiki/Start-Wi--Fi)
-   * [Stop Wi-Fi](https://github.com/whitecatboard/whitecat-ide/wiki/Stop-Wi--Fi)
+   * [Start Wi-Fi](https://github.com/whitecatboard/whitecat-ide/wiki/Start-Wi-Fi)
+   * [Stop Wi-Fi](https://github.com/whitecatboard/whitecat-ide/wiki/Stop-Wi-Fi)
