@@ -8,4 +8,4 @@ You will see the following window to configure the Wi-Fi:
 
 <kbd>![](http://git.whitecatboard.org/wifi_setup_en.png)</kbd>
 
-Enter the information related to your Wi-Fi and press the Configure button to setup the Wi-Fi.
+Enter the information related to your Wi-Fi and press the Configure button to configure the Wi-Fi.
