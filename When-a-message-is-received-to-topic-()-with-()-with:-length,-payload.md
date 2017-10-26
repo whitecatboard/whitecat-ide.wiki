@@ -1,1 +1,5 @@
-.
+This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [MQTT block](https://github.com/whitecatboard/whitecat-ide/wiki/MQTT-blocks) and an [Event block](https://github.com/whitecatboard/whitecat-ide/wiki/Event-blocks that starts the Wi-Fi. Before using this block you must to [setup MQTT](https://github.com/whitecatboard/whitecat-ide/wiki/MQTT-setup).
+
+## Shape
+
+![](http://git.whitecatboard.org/shape_mqtt_subscribe_en.png)
