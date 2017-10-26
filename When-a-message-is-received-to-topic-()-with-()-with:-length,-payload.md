@@ -1,4 +1,4 @@
-This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [MQTT block](https://github.com/whitecatboard/whitecat-ide/wiki/MQTT-blocks) and an [Event block](https://github.com/whitecatboard/whitecat-ide/wiki/Event-blocks) that is activated when a MQTT message is published to a specified topic. Before using this block you must to [setup MQTT](https://github.com/whitecatboard/whitecat-ide/wiki/MQTT-setup).
+This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [MQTT block](https://github.com/whitecatboard/whitecat-ide/wiki/MQTT-blocks) and an [Event block](https://github.com/whitecatboard/whitecat-ide/wiki/Event-blocks) that is activated when a MQTT message is published to a specified topic. Before using this block you must [setup MQTT](https://github.com/whitecatboard/whitecat-ide/wiki/MQTT-setup).
 
 ## Shape
 
