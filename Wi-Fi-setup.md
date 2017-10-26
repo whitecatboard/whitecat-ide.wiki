@@ -1,1 +1,1 @@
-Wi-Fi must be setup before using any [Wi-Fi block]. In the setup process you must provide the Wi-Fi connection parameters, such as the SSID and password for make the connection.
+Wi-Fi must be setup before using any [Wi-Fi block](https://github.com/whitecatboard/whitecat-ide/wiki/Network-blocks). In the setup process you must provide the Wi-Fi connection parameters, such as the SSID and password for make the connection.
