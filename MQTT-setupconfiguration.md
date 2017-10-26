@@ -9,3 +9,5 @@ You will see the following window to configure MQTT:
 <kbd>![](http://git.whitecatboard.org/mqtt_setup_en.png)</kbd>
 
 Enter the MQTT broker credentials and press the Configure button to configure MQTT.
+
+All The Whitecat IDE users have a personal free account on our public MQTT broker. If you want to use this account press the Get data button in the above window to get the credentials.
