@@ -4,6 +4,7 @@ Remember that due to the LoRa specs the reception windows are created after a tr
 
 When this block is activated 2 [Reporter blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Reporter-blocks) are available to obtain the port where the frame is received and the payload. To create this blocks, right-click over the shape and select one of the Created options in the contextual menu:
 
+![](http://git.whitecatboard.org/lora_menu_en.png)
 
 ## Shape
 
