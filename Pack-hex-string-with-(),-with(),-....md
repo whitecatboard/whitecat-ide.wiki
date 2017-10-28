@@ -4,6 +4,29 @@ A hexadecimal string is a representation of a serie of bytes in text format, in 
 
 The encoded string contain the information about the data type of each packed value and it's value.
 
+## The encoding mechanism
+
+**Assumptions:**
+
+* Data is in little-endian format (least significant byte, is at the lowest address)
+* Integers have a length of 32 bits
+* Floats are represented in IEEE 754 single-precision format, and have a length of 32 bits
+* Booleans are represented in a byte (1 = true, 0 = false)
+* Strings are ended by the NULL char (0x00)
+
+Data is packed in an hexadecimal's string representation, with this format:
+
+* Header
+  * First byte: number of values packed in the string
+  * N bytes with the information about the data type of each packed value. Each byte have information about 2 packed values, one for each nibble. Data types are coded in this way:
+    * 0b0000: Number
+    * 0b0001: Integer
+    * 0b0010: Nil
+    * 0b0011: Boolean
+    * 0b0100: String
+
+* N bytes of data
+
 ## Shape
 
 ![](http://git.whitecatboard.org/shape_text_pack_en.png)
