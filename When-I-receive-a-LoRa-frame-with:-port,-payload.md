@@ -12,7 +12,13 @@ When this block is activated 2 [Reporter blocks](https://github.com/whitecatboar
 
 ## Example
 
-In this example the ambient temperature from a DHT11 sensor is transmitted to the LoRa network.
+This examples waits for a LoRa frame. When the frame is received:
+
+* Payload is unpacked. In this case, we assume that the cloud app, send us the action to execute in the first packed value in the payload, so we unpack to the action variable.
+* If action equals to 1 a led is turn on.
+* If action equals to 2 a led is turn off.
+
+Take note that we must to transmit a LoRa frame to enable the receive window. In this case we send an empty payload.
 
 ![](http://git.whitecatboard.org/example_401fcf20-bc29-11e7-862f-363031333461_en.png)
 
