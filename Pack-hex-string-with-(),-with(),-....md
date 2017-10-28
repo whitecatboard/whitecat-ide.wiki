@@ -1,4 +1,8 @@
-This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Reporter block](https://github.com/whitecatboard/whitecat-ide/wiki/Reporter-blocks) that encodes a serie of specified values into a hexadecimal string. The hexadecimal string contain the information about the data type of each packed value and it's value.
+This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Reporter block](https://github.com/whitecatboard/whitecat-ide/wiki/Reporter-blocks) that encodes a serie of specified values into a hexadecimal string.
+
+A hexadecimal string is a representation of a serie of bytes in text format, in which every byte its convert to it's hexadecimal representation in text. For example, the integer value 127 are represented by the "7F" string.
+
+The encoded string contain the information about the data type of each packed value and it's value.
 
 ## Shape
 
