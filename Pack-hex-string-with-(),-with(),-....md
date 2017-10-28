@@ -10,7 +10,7 @@ The encoded string contain the information about the data type of each packed va
 
 ## Example
 
-In this the values 10.2 and 25.3 are packed and then unpacked.
+In this example the values 10.2 and 25.3 are packed and then unpacked.
 
 ![](http://git.whitecatboard.org/example_f696d2bd-bc1d-11e7-862f-363031333461_en.png)
 
