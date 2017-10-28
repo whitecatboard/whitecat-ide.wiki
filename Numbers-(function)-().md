@@ -7,7 +7,8 @@ This block can take the following functions:
 * -: inverts the sign for the operand.
 * ln: calculates the napierian logarithm for the operand.
 * log10: calculates the common logarithm (logarithm with base 10) for the operand.
-* e^: calculates the e number 
+* e^: raises the e number to the operand'th power.
+* 10^: raises 10 to the operand'th power.
 
 ## Shape
 
