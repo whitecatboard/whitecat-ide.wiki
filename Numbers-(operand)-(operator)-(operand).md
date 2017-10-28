@@ -7,3 +7,7 @@ This block can take the following operators:
   * x: Multiplies both operands.
   * <<: Divides numerator (first operand) by de-numerator (second operand).
   * ^: Raises first operand to the second operand'th power.
+
+## Shape
+
+![](http://git.whitecatboard.org/shape_math_arithmetic_en.png)
