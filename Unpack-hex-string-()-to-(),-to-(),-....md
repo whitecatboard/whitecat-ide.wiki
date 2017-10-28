@@ -8,12 +8,7 @@ A hexadecimal string is a representation of a serie of bytes in text format, in 
 
 ## Example
 
-In this example a led is turned off if a switch is pushed, and turned on if the switch is released.
-
-Instructions:
-
-* Connect a switch to GPIO25
-* Connect a led to GPIO26
+In this the values 10.2 and 25.3 are packed and then unpacked.
 
 ![](http://git.whitecatboard.org/example_f696d2bd-bc1d-11e7-862f-363031333461_en.png)
 
