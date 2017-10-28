@@ -6,7 +6,7 @@ The encoded string contain the information about the data type of each packed va
 
 ## The encoding mechanism
 
-**Assumptions:**
+Assumptions:
 
 * Data is in little-endian format (least significant byte, is at the lowest address)
 * Integers have a length of 32 bits
