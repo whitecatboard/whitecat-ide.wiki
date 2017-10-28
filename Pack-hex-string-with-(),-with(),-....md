@@ -40,7 +40,8 @@ Example:
 01      : true (boolean)
 04000000: 4 (integer)
 
-Take note that the nil value is only present in the header and has not representation in the data.
+Observe that the nil value is only present in the header and has not
+representation in the data.
 ```
 
 ## Shape
