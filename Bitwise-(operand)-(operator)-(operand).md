@@ -1,4 +1,4 @@
-This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Bitwise block](https://github.com/whitecatboard/whitecat-ide/wiki/Bitwise-blocks) and a [Reporter block](https://github.com/whitecatboard/whitecat-ide/wiki/Reporter-blocks) that reports the value of the expression resulting to applying the specified operator to the specified operands. The operands must be numbers.
+This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Bitwise block](https://github.com/whitecatboard/whitecat-ide/wiki/Bitwise-blocks), an [Operator block](https://github.com/whitecatboard/whitecat-ide/wiki/Operator-blocks), and a [Reporter block](https://github.com/whitecatboard/whitecat-ide/wiki/Reporter-blocks) that reports the value of the expression resulting to applying the specified operator to the specified operands. The operands must be numbers.
 
 This block can take the following operator:
 
