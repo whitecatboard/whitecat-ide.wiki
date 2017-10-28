@@ -1,6 +1,10 @@
 This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [LoRa block](https://github.com/whitecatboard/whitecat-ide/wiki/LoRa-blocks) that transmit a LoRa frame to the network. The frame is sent to an specified port and payload. Before using this block you must [configure LoRa](https://github.com/whitecatboard/whitecat-ide/wiki/LoRa-configuration).
 
-The payload must be an hexadecimal string. Use the ["Pack hex string with (), with(), ..." block](https://github.com/whitecatboard/whitecat-ide/wiki/Pack-hex-string-with-(),-with(),-...) to pack a serie of values and use it as the payload.
+The payload is a hexadecimal string. A hexadecimal string is a representation of a serie of bytes in text format, in which every byte is converted to it's hexadecimal representation in text. For example, the integer value 127 are represented by the "7F" string.
+
+To minimize the time on air, the block converts the hexadecimal string to a byte representation and transmit this bytes.
+
+Use the ["Pack hex string with (), with(), ..." block](https://github.com/whitecatboard/whitecat-ide/wiki/Pack-hex-string-with-(),-with(),-...) to pack a serie of values and use it as the payload.
 
 ## Shape
 
