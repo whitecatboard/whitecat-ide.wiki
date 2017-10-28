@@ -27,6 +27,22 @@ Data is packed in an hexadecimal's string representation, with this format:
 
 * N bytes of data
 
+```text
+Example:
+
+03 13 20 01000000 01 04000000
+
+03 is the number of packed values, in this case 3
+13 is the type of the first and second packed values: integer and boolean
+21 is the type of the third and fourth packed values: nil and integer
+
+01000000: 1 (integer)
+01      : true (boolean)
+04000000: 4 (integer)
+
+Take note that the nil value is only present in the header and has not representation in the data.
+```
+
 ## Shape
 
 ![](http://git.whitecatboard.org/shape_text_pack_en.png)
