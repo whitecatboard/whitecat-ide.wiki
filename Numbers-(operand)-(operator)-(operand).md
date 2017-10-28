@@ -5,7 +5,7 @@ This block can take the following operators:
   * +: Adds two operands.
   * -: Subtracts second operand from the first.
   * x: Multiplies both operands.
-  * <<: Divides numerator (first operand) by de-numerator (second operand).
+  * ÷: Divides numerator (first operand) by de-numerator (second operand).
   * ^: Raises first operand to the second operand'th power.
 
 ## Shape
