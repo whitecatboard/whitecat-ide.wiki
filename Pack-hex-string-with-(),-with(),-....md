@@ -1,4 +1,4 @@
-This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) code encodes a series of specified values into an hexadecimal string.
+This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Reporter block](https://github.com/whitecatboard/whitecat-ide/wiki/Reporter-blocks) that encodes a serie of specified values into a hexadecimal string.
 
 ## Shape
 
