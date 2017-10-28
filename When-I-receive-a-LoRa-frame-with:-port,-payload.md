@@ -6,7 +6,11 @@ When this block is activated 2 [Reporter blocks](https://github.com/whitecatboar
 
 ![](http://git.whitecatboard.org/lora_menu_en.png)
 
-The payload is an hexadecimal string. Use the ["Pack hex string with (), with(), ..." block](https://github.com/whitecatboard/whitecat-ide/wiki/Pack-hex-string-with-(),-with(),-...) to pack a serie of values and use it as the payload.
+The payload is a hexadecimal string. A hexadecimal string is a representation of a serie of bytes in text format, in which every byte is converted to it's hexadecimal representation in text. For example, the integer value 127 are represented by the "7F" string.
+
+To minimize the time on air, the block converts the hexadecimal string to a byte representation and transmit this bytes.
+
+To avoid working with bytes from blocks, we provide the ["Unpack hex string () to (), to (), ..." block](https://github.com/whitecatboard/whitecat-ide/wiki/Unpack-hex-string-()-to-(),-to-(),-...) which decodes a hexadecimal string coded by the ["Pack hex string with (), with(), ..."](https://github.com/whitecatboard/whitecat-ide/wiki/Pack-hex-string-with-(),-with(),-...) block.
 
 ## Shape
 
