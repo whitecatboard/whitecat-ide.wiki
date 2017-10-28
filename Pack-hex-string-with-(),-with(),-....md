@@ -7,3 +7,5 @@ The encoded string contain the information about the data type of each packed va
 ## Shape
 
 ![](http://git.whitecatboard.org/shape_text_pack_en.png)
+
+f696d2bd-bc1d-11e7-862f-363031333461
