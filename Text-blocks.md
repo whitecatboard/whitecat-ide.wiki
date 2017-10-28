@@ -1,1 +1,1 @@
-.
+This [blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Block) are [Operator blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Operator-blocks), and [Reporter blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Reporter-blocks) that reports the value of the expression resulting to applying the specified operator to the specified operands. The operands must be text.
