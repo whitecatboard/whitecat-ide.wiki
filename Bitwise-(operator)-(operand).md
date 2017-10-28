@@ -1,6 +1,6 @@
-This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Bitwise block](https://github.com/whitecatboard/whitecat-ide/wiki/Bitwise-blocks) and a [Reporter block](https://github.com/whitecatboard/whitecat-ide/wiki/Reporter-blocks) that reports the evaluation of the specified single operand in the specified expression.
+This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Bitwise block](https://github.com/whitecatboard/whitecat-ide/wiki/Bitwise-blocks) and a [Reporter block](https://github.com/whitecatboard/whitecat-ide/wiki/Reporter-blocks) that reports the value of the expression resulting to applying the specified operator to the specified operand. The operand must be a number.
 
-This block can take the following operands:
+This block can take the following operators:
 
 ~: Binary Ones Complement Operator and has the effect of 'flipping' bits.
 
