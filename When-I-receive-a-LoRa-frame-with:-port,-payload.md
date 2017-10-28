@@ -6,6 +6,8 @@ When this block is activated 2 [Reporter blocks](https://github.com/whitecatboar
 
 ![](http://git.whitecatboard.org/lora_menu_en.png)
 
+The payload is an hexadecimal string. Use the ["Pack hex string with (), with(), ..." block](https://github.com/whitecatboard/whitecat-ide/wiki/Pack-hex-string-with-(),-with(),-...) to pack a serie of values and use it as the payload.
+
 ## Shape
 
 ![](http://git.whitecatboard.org/shape_when_i_receive_a_lora_frame_en.png)
