@@ -8,3 +8,7 @@ Blocks are organised in categories:
 * Communications
   * [CAN blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Can-blocks)
   * [I2C blocks](https://github.com/whitecatboard/whitecat-ide/wiki/I2C-blocks)
+* Network
+  * Wi-Fi
+    * [Start Wi-Fi](https://github.com/whitecatboard/whitecat-ide/wiki/Start-Wi-Fi)
+    * [Stop Wi-Fi](https://github.com/whitecatboard/whitecat-ide/wiki/Stop-Wi-Fi)
