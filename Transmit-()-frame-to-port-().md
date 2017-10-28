@@ -8,7 +8,7 @@ The payload must be an hexadecimal string. Use the ["Pack hex string with (), wi
 
 ## Example
 
-In this the values 10.2 and 25.3 are packed and then unpacked.
+In this example the ambient temperature from a DHT11 sensor is transmitted to the LoRa network.
 
 ![](http://git.whitecatboard.org/example_1e879425-bc24-11e7-862f-363031333461_en.png)
 
