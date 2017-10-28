@@ -9,3 +9,11 @@ When this block is activated 2 [Reporter blocks](https://github.com/whitecatboar
 ## Shape
 
 ![](http://git.whitecatboard.org/shape_when_i_receive_a_lora_frame_en.png)
+
+## Example
+
+In this example the ambient temperature from a DHT11 sensor is transmitted to the LoRa network.
+
+![](http://git.whitecatboard.org/example_401fcf20-bc29-11e7-862f-363031333461_en.png)
+
+[Run](https://ide.whitecatboard.org/?file=401fcf20-bc29-11e7-862f-363031333461) this example in The Whitecat IDE.
