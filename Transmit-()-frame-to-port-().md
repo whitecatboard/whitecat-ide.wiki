@@ -5,3 +5,11 @@ The payload must be an hexadecimal string. Use the ["Pack hex string with (), wi
 ## Shape
 
 ![](http://git.whitecatboard.org/shape_lora_tx_en.png)
+
+## Example
+
+In this the values 10.2 and 25.3 are packed and then unpacked.
+
+![](http://git.whitecatboard.org/example_1e879425-bc24-11e7-862f-363031333461_en.png)
+
+[Run](https://ide.whitecatboard.org/?file=1e879425-bc24-11e7-862f-363031333461) this example in The Whitecat IDE.
