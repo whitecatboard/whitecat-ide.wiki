@@ -8,10 +8,6 @@ Blocks are organised in categories:
 * Communications
   * [CAN blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Can-blocks)
   * [I2C blocks](https://github.com/whitecatboard/whitecat-ide/wiki/I2C-blocks)
-* Network
-  * Wi-Fi
-    * [Start Wi-Fi](https://github.com/whitecatboard/whitecat-ide/wiki/Start-Wi-Fi)
-    * [Stop Wi-Fi](https://github.com/whitecatboard/whitecat-ide/wiki/Stop-Wi-Fi)
-* MQTT
-  * [When a message is received to topic () with () with: length, payload](https://github.com/whitecatboard/whitecat-ide/wiki/When-a-message-is-received-to-topic-()-with-()-with:-length,-payload)
-  * [Publish () to topic () with ()](https://github.com/whitecatboard/whitecat-ide/wiki/Publish-()-to-topic-()-with-())
+* [Network blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Network-blocks)
+* [LoRa blocks](https://github.com/whitecatboard/whitecat-ide/wiki/LoRa-blocks)
+* [MQTT blocks](https://github.com/whitecatboard/whitecat-ide/wiki/MQTT-blocks)
