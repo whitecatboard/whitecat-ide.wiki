@@ -1,4 +1,4 @@
-This [blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Block) are [Reporter blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Reporter-blocks) that reports the value of the expression resulting to applying the specified operator to the specified operands.
+This [blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Block) are [Reporter blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Reporter-blocks) that reports the value of the expression resulting to applying an operator to a serie of operands.
 
 ## List of operators blocks
 
