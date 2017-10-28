@@ -10,7 +10,7 @@ The payload is a hexadecimal string. A hexadecimal string is a representation of
 
 To minimize the time on air, the block converts the hexadecimal string to a byte representation and transmit this bytes.
 
-To avoid working with bytes from blocks, we provide the ["Unpack hex string () to (), to (), ..." block](https://github.com/whitecatboard/whitecat-ide/wiki/Unpack-hex-string-()-to-(),-to-(),-...) which decodes a hexadecimal string coded by the ["Pack hex string with (), with(), ..."](https://github.com/whitecatboard/whitecat-ide/wiki/Pack-hex-string-with-(),-with(),-...) block.
+To avoid working with bytes from blocks, we provide the ["Unpack hex string () to (), to (), ..." block](https://github.com/whitecatboard/whitecat-ide/wiki/Unpack-hex-string-()-to-(),-to-(),-...) which decodes a hexadecimal string coded using the same encoding mechanism used by the ["Pack hex string with (), with(), ..."](https://github.com/whitecatboard/whitecat-ide/wiki/Pack-hex-string-with-(),-with(),-...) block.
 
 ## Shape
 
