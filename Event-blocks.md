@@ -7,3 +7,4 @@ Events [blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Block) are us
 * [Broadcast () and wait](https://github.com/whitecatboard/whitecat-ide/wiki/Broadcast-()-and-wait)
 * [When digital pin () changes at ()](https://github.com/whitecatboard/whitecat-ide/wiki/When-digital-pin-()-changes-at-())
 * [When a message is received to topic () with () with: length, payload](https://github.com/whitecatboard/whitecat-ide/wiki/When-a-message-is-received-to-topic-()-with-()-with:-length,-payload)
+* [When I receive a LoRa frame with: port, payload]()
