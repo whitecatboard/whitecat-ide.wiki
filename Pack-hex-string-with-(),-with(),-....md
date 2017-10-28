@@ -8,4 +8,10 @@ The encoded string contain the information about the data type of each packed va
 
 ![](http://git.whitecatboard.org/shape_text_pack_en.png)
 
-f696d2bd-bc1d-11e7-862f-363031333461
+## Example
+
+In this the values 10.2 and 25.3 are packed and then unpacked.
+
+![](http://git.whitecatboard.org/example_f696d2bd-bc1d-11e7-862f-363031333461_en.png)
+
+[Run](https://ide.whitecatboard.org/?file=f696d2bd-bc1d-11e7-862f-363031333461) this example in The Whitecat IDE.
