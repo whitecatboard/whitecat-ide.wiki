@@ -5,4 +5,4 @@ LoRaWAN defines the communication protocol and system architecture for the netwo
 ## List of LoRa blocks
 
    * [Transmit () frame to port ()](https://github.com/whitecatboard/whitecat-ide/wiki/Transmit-()-frame-to-port-())
-   * [When I receive a LoRa frame with: port, payload](https://github.com/whitecatboard/whitecat-ide/wiki/When-I-receive-a-LoRa-frame-with:-port,-payload)
+   * [When I receive a LoRa frame with: port, payload](https://github.com/whitecatboard/whitecat-ide/wiki/Event:-When-I-receive-a-LoRa-frame-with:-port,-payload)
