@@ -4,5 +4,5 @@ Bitwise operations operates on one or more bit patterns or binary numerals at th
 
 ## List of bitwise blocks
 
-  * [operator) (operand)](https://github.com/whitecatboard/whitecat-ide/wiki/Bitwise:-(operator)-(operand))
+  * [(operator) (operand)](https://github.com/whitecatboard/whitecat-ide/wiki/Bitwise:-(operator)-(operand))
   * [(operand) (operator) (operand)](https://github.com/whitecatboard/whitecat-ide/wiki/Bitwise:-(operand)-(operator)-(operand))
