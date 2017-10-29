@@ -8,5 +8,4 @@ This block can take the following properties:
 * whole: the number operand is a whole number?
 * positive: the number operand is a positive number?
 * negative: the number operand is a negative number?
-* divisible by: the number operand is a negative number?
 * divisible by: the number operand is a divisible by the second operand number?
