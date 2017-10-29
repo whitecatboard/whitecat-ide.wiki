@@ -20,11 +20,15 @@ For an ADC sensor, you must select the ADC unit and the ADC channel or the GPIO 
 
 <kbd>![](http://git.whitecatboard.org/new_sensor_adc_en.png)</kbd>
 
+For an I2C sensor, you must select the I2C unit at which the sensor is attached:
+
+<kbd>![](http://git.whitecatboard.org/new_sensor_i2c_en.png)</kbd>
+
 For a GPIO sensor, you must select the GPIO at which the sensor is attached:
 
 <kbd>![](http://git.whitecatboard.org/new_sensor_gpio_en.png)</kbd>
 
-For a 1-WIRE sensor, you must select the device number and the GPIO at which the sensor is attached:
+For a 1-WIRE sensor, you must GPIO at which the sensor is attached and the sensor identifier on the 1-WIRE bus:
 
 <kbd>![](http://git.whitecatboard.org/new_sensor_1_wire_en.png)</kbd>
 
