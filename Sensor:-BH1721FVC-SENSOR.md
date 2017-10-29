@@ -1,4 +1,4 @@
-# About this
+# Sensor informationm
 
 BH1721FVC is an digital Ambient Light Sensor IC for I2C bus interface. 
 
@@ -15,24 +15,19 @@ BH1721FVC is an digital Ambient Light Sensor IC for I2C bus interface.
   * Light source dependency is little. (ex. Incandescent Lamp. Fluorescent Lamp. Halogen Lamp. White LED. Sun Light)
   * Small measurement variation (+/- 15%)
 
-# Specification
-
 | What         |                 | Comments                    |
 |--------------|-----------------|-----------------------------|
-| Identifier   | BH1721FVC       | ![](http://git.whitecatboard.org/BH1721FVC.png)                            |
+| Category   | Illuminance       | ![](http://git.whitecatboard.org/BH1721FVC.png)                            |
+| Sensor | BH1721FVC | |
 | Interface    | I2C             |                             |
-| Provides     | illuminance     | lux (\*)                    |
-| Properties   | resolution      | 0 = Auto-Resolution Mode<br/>1 = H-Resolution Mode<br/>2 = L-Resolution Mode<br/><br/>Default value is H-Resolution Mode | 
+| Read () from sensor     | illuminance     | lux (\*)                    |
+| Set () with value () for sensor   | resolution      | 0 = Auto-Resolution Mode<br/>1 = H-Resolution Mode<br/>2 = L-Resolution Mode<br/><br/>Default value is H-Resolution Mode | 
 |              | calibration     | Calibration data +/- lux    |
 | [Datasheet](http://rohmfs.rohm.com/en/products/databook/datasheet/ic/sensor/light/bh1721fvc-e.pdf) | | |
-
-# Notes
 
 * The resolution must be set according to the illuminance range to be measured (datasheet page 5).
 * The programmer can use the calibration property to correct sensor readings that may be influenced by the location of the sensor, such as when the sensor is mounted behind a protective glass.
  
-# Comments
-
 **_(\*)_**
 
 | lux            | Surfaces illuminated by                         |
@@ -50,22 +45,3 @@ BH1721FVC is an digital Ambient Light Sensor IC for I2C bus interface.
 | 1000           | Overcast day: typical TV studio lighting        |
 | 10,000–25,000	 | Full daylight (not direct sun)                  |
 | 32,000–100,000 | Direct sunlight
-
-# Code
-
-```lua
--- Attach BH1721FVC sensor to I2C0
-s = sensor.attach("BH1721FVC", i2c.I2C0, 0)
-
--- If your resolution / calibration values differ from de default values uncomment the
--- following lines and set your own values
--- s:set("resolution", 1)
--- s:set("calibration", 0)
-
-while true do
-  print(s:read("illuminance"))
-  tmr.delayms(500)
-end
-```
-
-[Back to sensor list](https://github.com/whitecatboard/Lua-RTOS-ESP32/wiki/Sensor-module#supported-sensors)
