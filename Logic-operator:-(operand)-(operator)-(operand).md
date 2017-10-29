@@ -6,7 +6,7 @@ This block accepts the following operators:
 * &#8800;: evaluates to true if first operand is not equal to the second operand.
 * <: evaluates to true if first operand is less than the second operand.
 * &le;: evaluates to true if first operand is less than or equal to the second operand.
-* : evaluates to true if first operand is greater than the second operand.
+* >: evaluates to true if first operand is greater than the second operand.
 * &ge: evaluates to true if first operand is greater than or equal to the second operand.
 
 ## Shape
