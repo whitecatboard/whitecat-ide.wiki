@@ -1,4 +1,4 @@
-# Specification
+# Sensor information
 
 | What         | Description | Comments                   |
 |--------------|-------------|----------------------------|
