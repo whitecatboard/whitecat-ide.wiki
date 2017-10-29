@@ -2,4 +2,4 @@ This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Log
 
 ## Shape
 
-![](http://git.whitecatboard.org/shape_logic_nul_en.png)
+![](http://git.whitecatboard.org/shape_logic_null_en.png)
