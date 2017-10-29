@@ -14,7 +14,7 @@ Control [blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Block) are t
 
 **Exceptions:**
    * [Try () catch () finally ()](wiki/Control:-Try-()-catch-()-finally-())
-   * [When error () is catched do ()](wiki/Control:-When-error-()-is-catched-do-())
+   * [When error () is catched do ()](https://github.com/whitecatboard/whitecat-ide/wiki/Control:-Try-()-catch-()-finally-())
    * [Raise catched error again](wiki/Control:-Raise-catched-error-again)
 
 **Delay blocks:**
