@@ -2,7 +2,7 @@ This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Num
 
 This block can take the following constants:
 
-* &#903c0
+* &#8734;
 
 ## Shape
 
