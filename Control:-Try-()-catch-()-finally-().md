@@ -1,5 +1,7 @@
 This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Control block](https://github.com/whitecatboard/whitecat-ide/wiki/Control-blocks) that execute a script that can potentially trigger an exception (try part), handle the exceptions without stop the program (catch part), and continue with the normal execution of the program regardless of whether an exception has occurred (finally part).
 
+The exceptions are handled in the catch part using the ["When error () is catched do ()"](https://github.com/whitecatboard/whitecat-ide/wiki/Control:-When-error-()-is-catched-do-()) which can execute a script or another depending on the exception.
+
 ## Shape
 
 ![](http://git.whitecatboard.org/shape_exception_try_en.png)
