@@ -2,7 +2,7 @@ Variables must be created before using any [Variable block](https://github.com/w
 
 Variable creation is done pressing the Create variable button in the Variables category:
 
-<kbd>![](http://git.whitecatboard.org/lora_variables_button_en.png)</kbd>
+<kbd>![](http://git.whitecatboard.org/variables_button_en.png)</kbd>
 
 You will see the following window to create the variable:
 
