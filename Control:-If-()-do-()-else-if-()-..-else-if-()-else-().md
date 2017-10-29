@@ -1,4 +1,4 @@
-This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Control block](https://github.com/whitecatboard/whitecat-ide/wiki/Control-blocks) that evaluates a series of boolean expressions and when one of them is evaluated to true its corresponding script is executed. If any expression is evaluated to true the else script is executed. Else if and Else parts are optional.
+This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Control block](https://github.com/whitecatboard/whitecat-ide/wiki/Control-blocks) that evaluates a series of boolean expressions and when one of them is evaluated to true, its corresponding script is executed. If any expression is evaluated to true the else script is executed. Else if and Else parts are optional.
 
 ## Shape
 
