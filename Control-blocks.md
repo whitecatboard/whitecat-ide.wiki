@@ -11,7 +11,7 @@ Control [blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Block) are t
    * [() of loop](https://github.com/whitecatboard/whitecat-ide/wiki/Control:-()-of-loop)
 
 **Logic:**
-   * [If () do () else if () .. else if () else ()]()
+   * [If () do () else if () .. else if () else ()](https://github.com/whitecatboard/whitecat-ide/wiki/Control:-If-()-do-()-else-if-()-..-else-if-()-else-())
 
 **Exceptions:**
    * [Try () catch () finally ()](https://github.com/whitecatboard/whitecat-ide/wiki/Control:-Try-()-catch-()-finally-())
