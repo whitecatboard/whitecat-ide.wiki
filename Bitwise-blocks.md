@@ -6,5 +6,5 @@ Bitwise operations operates on one or more bit patterns or binary numerals at th
 
   * [(operator) (operand)](https://github.com/whitecatboard/whitecat-ide/wiki/Bitwise:-(operator)-(operand))
   * [(operand) (operator) (operand)](https://github.com/whitecatboard/whitecat-ide/wiki/Bitwise:-(operand)-(operator)-(operand))
-  * [MSB ()](https://github.com/whitecatboard/whitecat-ide/wiki/Bitwise:-MSB())
-  * [LSB ()](https://github.com/whitecatboard/whitecat-ide/wiki/Bitwise:-LSB())
+  * [MSB ()](https://github.com/whitecatboard/whitecat-ide/wiki/Bitwise:-MSB-())
+  * [LSB ()](https://github.com/whitecatboard/whitecat-ide/wiki/Bitwise:-LSB-())
