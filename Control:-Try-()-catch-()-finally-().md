@@ -1,1 +1,5 @@
-.
+This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Control block](https://github.com/whitecatboard/whitecat-ide/wiki/Control-blocks) terminates the loop or continues the loop with the next iteration.
+
+## Shape
+
+![](http://git.whitecatboard.org/shape_exception_try_en.png)
