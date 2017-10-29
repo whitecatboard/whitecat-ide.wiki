@@ -4,10 +4,10 @@ Control [blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Block) are t
 
 **Loops blocks:**
 
-   * [Repeat () times](https://github.com/whitecatboard/whitecat-ide/wiki/Repeat-()-times)
-   * [Repeat () while](https://github.com/whitecatboard/whitecat-ide/wiki/Repeat-while-())
+   * [Repeat () times](https://github.com/whitecatboard/whitecat-ide/wiki/Control:-Repeat-()-times)
+   * [Repeat () while](https://github.com/whitecatboard/whitecat-ide/wiki/Control:-Repeat-while-())
 
 **Delay blocks:**
 
-   * [Wait () (unit)](https://github.com/whitecatboard/whitecat-ide/wiki/Wait-()-(unit))
-   * [Sleep () seconds](https://github.com/whitecatboard/whitecat-ide/wiki/Sleep-()-seconds)
+   * [Wait () (unit)](https://github.com/whitecatboard/whitecat-ide/wiki/Control:-Wait-()-(unit))
+   * [Sleep () seconds](https://github.com/whitecatboard/whitecat-ide/wiki/Control:-Sleep-()-seconds)
