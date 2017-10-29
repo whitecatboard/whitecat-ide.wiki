@@ -5,7 +5,7 @@ This block can take the following functions:
 * square root: calculates the square root for the operand.
 * absolute: calculates the absolute value for the operand.
 * -: inverts the sign for the operand.
-* ln: calculates the napierian logarithm for the operand.
+* ln: calculates the napierian (or natural) logarithm for the operand.
 * log10: calculates the common logarithm (logarithm with base 10) for the operand.
 * e^: raises the e number to the operand'th power.
 * 10^: raises 10 to the operand'th power.
