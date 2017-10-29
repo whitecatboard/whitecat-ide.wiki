@@ -13,7 +13,7 @@ Control [blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Block) are t
 **Logic:**
 
 **Exceptions:**
-   * [Try () catch () finally ()](wiki/Control:-Try-()-catch-()-finally-())
+   * [Try () catch () finally ()](https://github.com/whitecatboard/whitecat-ide/wiki/Control:-Try-()-catch-()-finally-())
    * [When error () is catched do ()](https://github.com/whitecatboard/whitecat-ide/wiki/Control:-Try-()-catch-()-finally-())
    * [Raise catched error again](wiki/Control:-Raise-catched-error-again)
 
