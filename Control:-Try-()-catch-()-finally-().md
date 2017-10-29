@@ -8,7 +8,7 @@ The exceptions are handled in the catch part using the ["When error () is catche
 
 ## Example
 
-Instructions:
+In this example a transmission to the LoRa network is protected by a try block. The transmission fails because a network connection is not stablished.
 
 * Connect a potentiometer to GPIO32
 
