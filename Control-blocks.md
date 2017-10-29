@@ -6,6 +6,9 @@ Control [blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Block) are t
 
    * [Repeat () times](https://github.com/whitecatboard/whitecat-ide/wiki/Control:-Repeat-()-times)
    * [Repeat () while](https://github.com/whitecatboard/whitecat-ide/wiki/Control:-Repeat-while-())
+   * [count with () from () to () by ()](https://github.com/whitecatboard/whitecat-ide/wiki/Control:-count-with-()-from-()-to-()-by-())
+   * [for each item () in list ()](https://github.com/whitecatboard/whitecat-ide/wiki/Control:-for-each-item-()-in-list-())
+   * [() of loop](https://github.com/whitecatboard/whitecat-ide/wiki/Control:-()-of-loop)
 
 **Delay blocks:**
 
