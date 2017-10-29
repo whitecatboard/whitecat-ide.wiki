@@ -9,3 +9,7 @@ This block can take the following properties:
 * positive: the number operand is a positive number?
 * negative: the number operand is a negative number?
 * divisible by: the number operand is a divisible by the second operand number?
+
+## Shape
+
+![](http://git.whitecatboard.org/shape_math_number_property_en.png)
