@@ -16,8 +16,16 @@ Once the category is selected select the sensor, which are filtered according to
 
 Now, you must inform about how the sensor is connected to your board. This depends on the sensor hardware interface. 
 
-For an ADC sensor, you must select the ADC unit and the ADC channel or pin at which the sensor is attached:
+For an ADC sensor, you must select the ADC unit and the ADC channel or the GPIO at which the sensor is attached:
 
 <kbd>![](http://git.whitecatboard.org/new_sensor_adc_en.png)</kbd>
+
+For a GPIO sensor, you must select the GPIO at which the sensor is attached:
+
+<kbd>![](http://git.whitecatboard.org/new_sensor_gpio_en.png)</kbd>
+
+For a 1-WIRE sensor, you must select the device number and the GPIO at which the sensor is attached:
+
+<kbd>![](http://git.whitecatboard.org/new_sensor_1_wire_en.png)</kbd>
 
 Enter the data required to create the sensor and press the Create button to create the sensor.
