@@ -1,4 +1,4 @@
-This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Number block](https://github.com/whitecatboard/whitecat-ide/wiki/Numbers-blocks), an [Operator block](https://github.com/whitecatboard/whitecat-ide/wiki/Operator-blocks), and a [Reporter block](https://github.com/whitecatboard/whitecat-ide/wiki/Reporter-blocks), that report the value of the expression resulting to applying the specified trigonometric function to the specified number operand.
+This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Number block](https://github.com/whitecatboard/whitecat-ide/wiki/Numbers-blocks), an [Operator block](https://github.com/whitecatboard/whitecat-ide/wiki/Operator-blocks), and a [Reporter block](https://github.com/whitecatboard/whitecat-ide/wiki/Reporter-blocks), that report the value of the expression resulting to applying the specified trigonometric function to the specified numeric operand.
 
 This block can take the following functions:
 
