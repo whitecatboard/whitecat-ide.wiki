@@ -2,8 +2,8 @@ This [blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Block) are [Ope
 
 ## List of logic operator blocks
 
-* [(constant)](https://github.com/whitecatboard/whitecat-ide/wiki/Logic-operator:-(constant))
 * [null](https://github.com/whitecatboard/whitecat-ide/wiki/Logic-operator:-null)
+* [(constant)](https://github.com/whitecatboard/whitecat-ide/wiki/Logic-operator:-(constant))
 * [(operand) (logical operator) (operand)](https://github.com/whitecatboard/whitecat-ide/wiki/Logic-operator:-(operand)-(logical-operator)-(operand))
 * [(operand) (relational operator) (operand)](https://github.com/whitecatboard/whitecat-ide/wiki/Logic-operator:-(operand)-(relational-operator)-(operand))
 * [Not (operand)](https://github.com/whitecatboard/whitecat-ide/wiki/Logic-operator:-Not-(operand))
