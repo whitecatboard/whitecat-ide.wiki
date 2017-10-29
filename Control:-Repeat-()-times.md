@@ -1,4 +1,4 @@
-This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Control block](https://github.com/whitecatboard/whitecat-ide/wiki/Control-blocks) that loop a given amount of times its [script](https://github.com/whitecatboard/whitecat-ide/wiki/Scripy), before allowing to continue.
+This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Control block](https://github.com/whitecatboard/whitecat-ide/wiki/Control-blocks) that loop a given amount of times its [script](https://github.com/whitecatboard/whitecat-ide/wiki/Script), before allowing to continue.
 
 ## Shape
 
