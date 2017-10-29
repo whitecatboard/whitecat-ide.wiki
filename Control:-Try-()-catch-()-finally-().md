@@ -1,4 +1,4 @@
-This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Control block](https://github.com/whitecatboard/whitecat-ide/wiki/Control-blocks) terminates the loop or continues the loop with the next iteration.
+This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Control block](https://github.com/whitecatboard/whitecat-ide/wiki/Control-blocks) that execute a script that can potentially trigger an exception (try part), handle the exceptions without stop the program (catch part), and continue with the normal execution of the program regardless of whether an exception has occurred (finally part).
 
 ## Shape
 
