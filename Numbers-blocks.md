@@ -2,7 +2,7 @@ This [blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Block) are [Ope
 
 ## List of Number blocks
   
-  * [() is (property)](https://github.com/whitecatboard/whitecat-ide/wiki/Numbers:-()-is-(property))
+  * [(value)](https://github.com/whitecatboard/whitecat-ide/wiki/Numbers:-(value))
   * [(constant)
 ](https://github.com/whitecatboard/whitecat-ide/wiki/Numbers:-(constant))
   * [(function) ()](https://github.com/whitecatboard/whitecat-ide/wiki/Numbers:-(function)-())
@@ -10,8 +10,8 @@ This [blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Block) are [Ope
   * [(operation) of list ()](https://github.com/whitecatboard/whitecat-ide/wiki/Numbers:-(operation)-of-list-())
   * [(round function) ()
 ](https://github.com/whitecatboard/whitecat-ide/wiki/Numbers:-(round-function)-())
+  * [() is (property)](https://github.com/whitecatboard/whitecat-ide/wiki/Numbers:-()-is-(property))
   * [(trigonometric function) ()](https://github.com/whitecatboard/whitecat-ide/wiki/Numbers:-(trigonometric-function)-())
-  * [(value)](https://github.com/whitecatboard/whitecat-ide/wiki/Numbers:-(value))
   * [constraint () low () high ()](https://github.com/whitecatboard/whitecat-ide/wiki/Numbers:-constraint-()-low-()-high-())
   * [random fraction](https://github.com/whitecatboard/whitecat-ide/wiki/Numbers:-random-fraction)
   * [random integer from () to ()](https://github.com/whitecatboard/whitecat-ide/wiki/Numbers:-random-integer-from-()-to-())
