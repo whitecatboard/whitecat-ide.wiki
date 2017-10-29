@@ -5,8 +5,8 @@
 | Category   | Temperature      | ![](http://git.whitecatboard.org/ds1820.png)                            |
 | Sensor | DS1820 | |
 | Interface    | 1-WIRE      |                             |
-| Provides     | temperature | celsius degrees             |
-| Read () from sensor   | resolution  | bits of resolution          |
+| Read () from sensor     | temperature | celsius degrees             |
+| Set () with value () for sensor  | resolution  | bits of resolution          |
 |              | rom         | address in the bus          |
 |              | type        | model                       |
 |              | numdev      | number of DS180 sensors in the bus |
