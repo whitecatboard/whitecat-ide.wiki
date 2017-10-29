@@ -1,4 +1,4 @@
-This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Variable block](https://github.com/whitecatboard/whitecat-ide/wiki/Variable-blocks), that stores the specified value into the specified variable.
+This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Variable block](https://github.com/whitecatboard/whitecat-ide/wiki/Variable-blocks), that accumulates the specified numeric value into the specified variable.
 
 ## Shape
 
