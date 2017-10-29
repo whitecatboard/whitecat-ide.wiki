@@ -32,4 +32,14 @@ For a 1-WIRE sensor, you must GPIO at which the sensor is attached and the senso
 
 <kbd>![](http://git.whitecatboard.org/new_sensor_1_wire_en.png)</kbd>
 
+For an UART sensor, you must select the UART unit at which the sensor is attached:
+
+<kbd>![](http://git.whitecatboard.org/new_sensor_uart_en.png)</kbd>
+
 Enter the data required to create the sensor and press the Create button to create the sensor.
+
+Once the sensor is created new blocks to work with the created sensor appears in the toolbox:
+
+<kbd>![](http://git.whitecatboard.org/new_sensor_step3_es.png)</kbd>
+
+Now work as usual to work with the sensor blocks.
