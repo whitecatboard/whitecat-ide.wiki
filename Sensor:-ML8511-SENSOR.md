@@ -19,7 +19,7 @@ standby current is 0.1uA, thus enabling a longer battery life.
 | Sensor | | |
 | Interface    | ADC             |                             |
 | Read () from sensor     | intensity       | mW/cm2                      |
-| Set () with value () for sensor | enable signal   | This sensor has an EN (enable) pin, active high. This property sets the GPIO number to use for enable the sensor.<br/><br/>Default value is -1 (sensor always enabled). | 
+| Set () with value () for sensor | enable signal   | This sensor has an EN (enable) pin, active high.<br/>This property sets the GPIO number to use for enable the sensor.<br/><br/>Default value is -1 (sensor always enabled). | 
 |              | calibration     | Calibration data +/- intensity  |
 | [Datasheet](https://cdn.sparkfun.com/datasheets/Sensors/LightImaging/ML8511_3-8-13.pdf) | | |
 
