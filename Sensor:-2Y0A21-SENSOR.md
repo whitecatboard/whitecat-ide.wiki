@@ -13,29 +13,14 @@ Distance measuring range : 10 to 80 cm
 * Consumption current : Typ. 30 mA
 * Supply voltage : 4.5 to 5.5 V
 
-# Specification
+# Sensor information
 
 Infrared sensor.
 
 | What         |             | Comments                   |
 |--------------|-------------|----------------------------|
-| Identifier   | 2Y0A21      | ![](http://git.whitecatboard.org/GP2Y0A21YK.jpg)            |
+| Category   | Distance      | ![](http://git.whitecatboard.org/GP2Y0A21YK.jpg)            |
+| Sensor | 2Y0A21 | |
 | Interface    | ADC         |                            |
-| Provides     | distance    | centimeters                |
-| Properties   | none        |                            |
+| Read () from sensor     | distance    | centimeters                |
 | [Datasheet](http://www.socle-tech.com/doc/IC%20Channel%20Product/Sensors/Distance%20Measuring%20Sensor/Analog%20Output/gp2y0a21yk_e.pdf)    |             |                            |
-
-
-# Code
-
-```lua
--- Attach sensor using an external ADC (ADS1115) / channel 0
-s = sensor.attach("2Y0A21", adc.ADS1115, 0)
-
-while true do
-  print("distance: "..s:read("distance").." cm")
-  tmr.delayms(500)
-end
-```
-
-[Back to sensor list](https://github.com/whitecatboard/Lua-RTOS-ESP32/wiki/Sensor-module#supported-sensors)
