@@ -1,3 +1,5 @@
+# Sensor information
+
 | What         |             | Comments                   |
 |--------------|-------------|----------------------------|
 | Category   | Temperature  | ![](http://git.whitecatboard.org/thermistor.png)                           |
