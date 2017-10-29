@@ -7,4 +7,4 @@
 | Interface    | GPIO        |                            |
 | Read () from sensor     | on          | 1 = switch active<br/>0 = switch inactive|
 
-* Hardware pull-ups are not required for switch.
+Hardware pull-ups are not required for switch.
