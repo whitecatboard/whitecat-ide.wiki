@@ -2,7 +2,7 @@
 
 | What         |             | Comments                    |
 |--------------|-------------|-----------------------------|
-| category   | Temperature      | ![](http://git.whitecatboard.org/ds1820.png)                            |
+| Category   | Temperature      | ![](http://git.whitecatboard.org/ds1820.png)                            |
 | Sensor | DS1820 | |
 | Interface    | 1-WIRE      |                             |
 | Provides     | temperature | celsius degrees             |
