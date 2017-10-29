@@ -2,8 +2,12 @@ This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Num
 
 This block can take the following functions:
 
-* : calculates the for the operand.
-
+* sin: calculates the sine for the operand. The operand is expressed in degrees.
+* cos: calculates the cosine for the operand. The operand is expressed in degrees.
+* tan: calculates the tangent for the operand. The operand is expressed in degrees.
+* asin: calculates the arc sine for the operand. The arc sine is the inverse sine function.
+* acos: calculates the arc cosine for the operand. The arc cosine is the inverse cosine function.
+* atan: calculates the arc tangent or the operand. The arc tangent is the inverse tangent function.
 ## Shape
 
 ![](http://git.whitecatboard.org/shape_math_trig_en.png)
