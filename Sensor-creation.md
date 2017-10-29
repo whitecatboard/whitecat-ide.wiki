@@ -14,4 +14,10 @@ Once the category is selected select the sensor, which are filtered according to
 
 <kbd>![](http://git.whitecatboard.org/new_sensor_step2_en.png)</kbd>
 
+Now, you must inform about how the sensor is connected to your board. This depends on the sensor hardware interface. 
+
+For an ADC sensor, you must select the ADC unit and the ADC channel at which the sensor is attached:
+
+<kbd>![](http://git.whitecatboard.org/new_sensor_adc_en.png)</kbd>
+
 Enter the data required to create the sensor and press the Create button to create the sensor.
