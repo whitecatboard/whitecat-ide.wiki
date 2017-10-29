@@ -6,6 +6,6 @@ The sensor creation is done pressing the Create new sensor button in the Sensors
 
 You will see the following window to create the sensor:
 
-<kbd>![](http://git.whitecatboard.org/new_sensor_setup_step_1_en.png)</kbd>
+<kbd>![](http://git.whitecatboard.org/new_sensor_step1_en.png)</kbd>
 
 Enter the data required to create the sensor and press the Create button to create the sensor.
