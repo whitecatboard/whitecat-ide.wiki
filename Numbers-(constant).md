@@ -2,7 +2,8 @@ This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Num
 
 This block can take the following constants:
 
-* &#8734;
+* &#960;: the pi number.
+* &#8734;: the infinite number.
 
 ## Shape
 
