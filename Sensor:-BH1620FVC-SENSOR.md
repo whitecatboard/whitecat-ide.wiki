@@ -18,10 +18,10 @@ BH1620FVC is an analog current output ambient light sensor.
 | Identifier   | Illuminance       | ![](http://git.whitecatboard.org/bh1620fvc.png)                            |
 | Sensor | BH1620FVC ||
 | Interface    | ADC             |                             |
-| Provides     | illuminance     | lux (\*)                         |
-| Read () from sensor   | gain            | 0 = H-Gain mode<br/>1 = M-Gain mode<br/>2 = L-Gain mode| 
+| Read () from sensor     | illuminance     | lux (\*)                         |
+| Set () with value () for sensor   | gain            | 0 = H-Gain mode<br/>1 = M-Gain mode<br/>2 = L-Gain mode| 
 |              | r1              | Iout R1 resistance value, in ohms.<br/>Default value is set to 5600 ohms.<br/>Please, refer to the datasheet page 4 for more information about R1.                           |
-| Set () with value () for sensor  | calibration     | Calibration data +/- lux   |
+|   | calibration     | Calibration data +/- lux   |
 | [Datasheet](http://rohmfs.rohm.com/en/products/databook/datasheet/ic/sensor/light/bh1721fvc-e.pdf) | | |
 
 * The gain must be set according to the illuminance range to be measured (datasheet page 5) through pins 3 and 4.
