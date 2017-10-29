@@ -1,4 +1,4 @@
-This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Number block](https://github.com/whitecatboard/whitecat-ide/wiki/Numbers-blocks), an [Operator block](https://github.com/whitecatboard/whitecat-ide/wiki/Operator-blocks), and a [Reporter block](https://github.com/whitecatboard/whitecat-ide/wiki/Reporter-blocks) that reports the value of the operation applied to the specified list
+This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Number block](https://github.com/whitecatboard/whitecat-ide/wiki/Numbers-blocks), an [Operator block](https://github.com/whitecatboard/whitecat-ide/wiki/Operator-blocks), and a [Reporter block](https://github.com/whitecatboard/whitecat-ide/wiki/Reporter-blocks), that report the value of the operation applied to the specified list.
 
 This block can take the following operations:
 

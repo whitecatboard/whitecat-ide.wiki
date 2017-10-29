@@ -1,4 +1,4 @@
-This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Number block](https://github.com/whitecatboard/whitecat-ide/wiki/Numbers-blocks), an [Operator block](https://github.com/whitecatboard/whitecat-ide/wiki/Operator-blocks), and a [Reporter block](https://github.com/whitecatboard/whitecat-ide/wiki/Reporter-blocks), that checks if a number operand satisfies a particular property.
+This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Number block](https://github.com/whitecatboard/whitecat-ide/wiki/Numbers-blocks), an [Operator block](https://github.com/whitecatboard/whitecat-ide/wiki/Operator-blocks), and a [Reporter block](https://github.com/whitecatboard/whitecat-ide/wiki/Reporter-blocks), that check if a number operand satisfies a particular property.
 
 This block can take the following properties:
 

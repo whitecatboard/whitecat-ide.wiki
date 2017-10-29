@@ -1,4 +1,4 @@
-This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Number block](https://github.com/whitecatboard/whitecat-ide/wiki/Numbers-blocks), an [Operator block](https://github.com/whitecatboard/whitecat-ide/wiki/Operator-blocks), and a [Reporter block](https://github.com/whitecatboard/whitecat-ide/wiki/Reporter-blocks) that constraint an specified value between two values.
+This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Number block](https://github.com/whitecatboard/whitecat-ide/wiki/Numbers-blocks), an [Operator block](https://github.com/whitecatboard/whitecat-ide/wiki/Operator-blocks), and a [Reporter block](https://github.com/whitecatboard/whitecat-ide/wiki/Reporter-blocks), that constraint a specified value between two values.
 
 ## Shape
 
