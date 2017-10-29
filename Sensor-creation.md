@@ -40,6 +40,6 @@ Enter the data required to create the sensor and press the Create button to crea
 
 Once the sensor is created new blocks to work with the created sensor appears in the toolbox:
 
-<kbd>![](http://git.whitecatboard.org/new_sensor_step3_es.png)</kbd>
+<kbd>![](http://git.whitecatboard.org/new_sensor_step3_en.png)</kbd>
 
 Now work as usual to work with the sensor blocks.
