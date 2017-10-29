@@ -5,6 +5,7 @@ Blocks are organised in categories:
 * [Event blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Event-blocks)
 * [Control blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Control-blocks)
 * [Operator blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Operator-blocks)
+* [Variable blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Variable-blocks)
 * [Input / Output blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Input---Output-blocks)
 * Communications
   * [CAN blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Can-blocks)
