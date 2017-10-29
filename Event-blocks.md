@@ -2,9 +2,9 @@ Events [blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Block) are us
 
 ## Lis of event blocks
 
-* [When I receive ()](https://github.com/whitecatboard/whitecat-ide/wiki/When-I-receive-())
-* [Broadcast ()](https://github.com/whitecatboard/whitecat-ide/wiki/Broadcast-())
-* [Broadcast () and wait](https://github.com/whitecatboard/whitecat-ide/wiki/Broadcast-()-and-wait)
-* [When digital pin () changes at ()](https://github.com/whitecatboard/whitecat-ide/wiki/When-digital-pin-()-changes-at-())
-* [When a message is received to topic () with () with: length, payload](https://github.com/whitecatboard/whitecat-ide/wiki/When-a-message-is-received-to-topic-()-with-()-with:-length,-payload)
-* [When I receive a LoRa frame with: port, payload](https://github.com/whitecatboard/whitecat-ide/wiki/When-I-receive-a-LoRa-frame-with:-port,-payload)
+* [When I receive ()](https://github.com/whitecatboard/whitecat-ide/wiki/Event:-When-I-receive-())
+* [Broadcast ()](https://github.com/whitecatboard/whitecat-ide/wiki/Event:-Broadcast-())
+* [Broadcast () and wait](https://github.com/whitecatboard/whitecat-ide/wiki/Event:-Broadcast-()-and-wait)
+* [When digital pin () changes at ()](https://github.com/whitecatboard/whitecat-ide/wiki/Event:-When-digital-pin-()-changes-at-())
+* [When a message is received to topic () with () with: length, payload](https://github.com/whitecatboard/whitecat-ide/wiki/Event:-When-a-message-is-received-to-topic-()-with-()-with:-length,-payload)
+* [When I receive a LoRa frame with: port, payload](https://github.com/whitecatboard/whitecat-ide/wiki/Event:-When-I-receive-a-LoRa-frame-with:-port,-payload)
