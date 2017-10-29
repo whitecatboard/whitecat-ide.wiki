@@ -1,1 +1,5 @@
-.
+This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Control block](https://github.com/whitecatboard/whitecat-ide/wiki/Control-blocks) that execute a script if an specified exception is catched.
+
+## Shape
+
+![](http://git.whitecatboard.org/shape_exception_catch_error_en.png)
