@@ -4,5 +4,5 @@ The publish-subscribe messaging pattern requires a message broker. The broker is
 
 ## List of MQTT blocks
 
-   * [Publish () to topic () with ()](https://github.com/whitecatboard/whitecat-ide/wiki/Publish-()-to-topic-()-with-())
+   * [Publish () to topic () with ()](https://github.com/whitecatboard/whitecat-ide/wiki/MQTT:-Publish-()-to-topic-()-with-())
    * [When a message is received to topic () with () with: length, payload](https://github.com/whitecatboard/whitecat-ide/wiki/Event:-When-a-message-is-received-to-topic-()-with-()-with:-length,-payload)
