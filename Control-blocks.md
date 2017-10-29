@@ -8,7 +8,7 @@ Control [blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Block) are t
    * [Repeat () while](https://github.com/whitecatboard/whitecat-ide/wiki/Control:-Repeat-while-())
    * [Count with () from () to () by ()](https://github.com/whitecatboard/whitecat-ide/wiki/Control:-Count-with-()-from-()-to-()-by-())
    * [For each item () in list ()](https://github.com/whitecatboard/whitecat-ide/wiki/Control:-For-each-item-()-in-list-())
-   * [() of loop](https://github.com/whitecatboard/whitecat-ide/wiki/Control:-()-of-loop)
+   * [() of loop](https://github.com/whitecatboard/whitecat-ide/wiki/Control:-Raise-catched-error-again)
 
 **Logic:**
 
