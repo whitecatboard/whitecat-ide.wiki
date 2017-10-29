@@ -7,4 +7,4 @@ This block accepts the following logical operators:
 
 ## Shape
 
-![](http://git.whitecatboard.org/shape_logic_compare_en.png)
+![](http://git.whitecatboard.org/shape_logic_operation_en.png)
