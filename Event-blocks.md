@@ -2,6 +2,7 @@ Events [blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Block) are us
 
 ## Lis of event blocks
 
+* [Forever](https://github.com/whitecatboard/whitecat-ide/wiki/Event:-Forever)
 * [When I receive ()](https://github.com/whitecatboard/whitecat-ide/wiki/Event:-When-I-receive-())
 * [Broadcast ()](https://github.com/whitecatboard/whitecat-ide/wiki/Event:-Broadcast-())
 * [Broadcast () and wait](https://github.com/whitecatboard/whitecat-ide/wiki/Event:-Broadcast-()-and-wait)
