@@ -12,7 +12,7 @@ Control [blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Block) are t
 
 **Logic:**
    * [If () do () else if () .. else if () else ()](https://github.com/whitecatboard/whitecat-ide/wiki/Control:-If-()-do-()-else-if-()-..-else-if-()-else-())
-   * [Test () if true () if false ()]()
+   * [Test () if true () if false ()](https://github.com/whitecatboard/whitecat-ide/wiki/Control:-Test-()-if-true-()-if-false-())
 
 **Exceptions:**
    * [Try () catch () finally ()](https://github.com/whitecatboard/whitecat-ide/wiki/Control:-Try-()-catch-()-finally-())
