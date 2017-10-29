@@ -1,13 +1,9 @@
-This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Logic operator block](https://github.com/whitecatboard/whitecat-ide/wiki/Logic-operator-blocks), and a [Reporter block](https://github.com/whitecatboard/whitecat-ide/wiki/Reporter-blocks), that compares two operands using an specified relational operator.
+This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Logic operator block](https://github.com/whitecatboard/whitecat-ide/wiki/Logic-operator-blocks), and a [Reporter block](https://github.com/whitecatboard/whitecat-ide/wiki/Reporter-blocks), that report the value of the expression resulting to applying the specified logical operator to the specified boolean operands.
 
-This block accepts the following relational operators:
+This block accepts the following logical operators:
 
-* =: evaluates to true if first operand is equal to the second operand.
-* &#8800;: evaluates to true if first operand is not equal to the second operand.
-* <: evaluates to true if first operand is less than the second operand.
-* &le;: evaluates to true if first operand is less than or equal to the second operand.
-* \>: evaluates to true if first operand is greater than the second operand.
-* ≥: evaluates to true if first operand is greater than or equal to the second operand.
+* and: evaluates to true both operands are true.
+* or: evaluates to true if one of the operands are true.
 
 ## Shape
 
