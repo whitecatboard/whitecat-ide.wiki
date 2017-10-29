@@ -3,6 +3,10 @@ This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Num
 This block can take the following constants:
 
 * &#960;: the pi number.
+* e: the e number.
+* φ: the golden ration.
+* sqrt(2): square root of 2.
+* sqrt(1/2): square root of 1/2.
 * &#8734;: the infinite number.
 
 ## Shape
