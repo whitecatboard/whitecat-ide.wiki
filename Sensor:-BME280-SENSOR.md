@@ -2,8 +2,6 @@
 
 [Back to sensor blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Sensor-blocks)
 
-# Sensor information
-
 | What         | Description | Comments                   |
 |--------------|-------------|----------------------------|
 | Interface    | I2C         |                            |
