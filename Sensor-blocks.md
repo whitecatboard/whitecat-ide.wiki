@@ -6,7 +6,7 @@ Sensor blocks are [blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Bl
 
    ![](http://git.whitecatboard.org/shape_sensor_read_en.png)
 
-* Execute a [script](https://github.com/whitecatboard/whitecat-ide/wiki/Script) when a magnitude measured by a sensor changes. This is done by a [Event block](https://github.com/whitecatboard/whitecat-ide/wiki/Event-blocks), and in the sensor documentation this block is noted as "When () changes from sensor".
+* Execute a [script](https://github.com/whitecatboard/whitecat-ide/wiki/Script) when a magnitude measured by a sensor changes. This is done by an [Event block](https://github.com/whitecatboard/whitecat-ide/wiki/Event-blocks), and in the sensor documentation this block is noted as "When () changes from sensor".
 
    A shape example of a "When () changes from sensor" block:
 
