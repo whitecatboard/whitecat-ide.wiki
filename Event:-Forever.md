@@ -3,3 +3,7 @@ This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Hat
 ## Shape
 
 ![Forever block](http://git.whitecatboard.org/shape_thread_en.png)
+
+## Example
+
+b42d6b24-bdc1-11e7-862f-363031333461
