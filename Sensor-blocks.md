@@ -19,6 +19,8 @@ Sensor blocks are [blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Bl
 
    ![](http://git.whitecatboard.org/shape_sensor_set_en.png)
 
+# Supported sensors
+
   | Category                 | Sensor                                                             |
   |--------------------------|--------------------------------------------------------------------|
   | Air Quality  |[SDS011](https://github.com/whitecatboard/whitecat-ide/wiki/Sensor:-SDS011-NOVA-PM-SENSOR) |
