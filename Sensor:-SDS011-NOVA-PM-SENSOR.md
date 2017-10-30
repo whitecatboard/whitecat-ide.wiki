@@ -1,3 +1,5 @@
+![](http://git.whitecatboard.org/sds011.png)
+
 # Sensor information
 
 The SDS011 using principle of laser scattering, can get the particle concentration between 0.3 to 10μm in the air. It with digital output and built-in fan is stable and reliable.
@@ -24,8 +26,6 @@ Using laser scattering principle. Light scattering can be induced when particles
 
 | What         |             | Comments                                 |
 |--------------|-------------|------------------------------------------|
-| Category   | Air quality      | ![](http://git.whitecatboard.org/sds011.png)    |
-| Sensor | SDS011 | |
 | Interface    | UART        |                                          |
 | Read () from sensor     | PM2.5       | particles per million <= 2.5 micrometers<br/>, in micro-grams / m3 |
 |              | PM10        | particles per million <= 10 micrometers,<br/>in micro-grams / m3  |
