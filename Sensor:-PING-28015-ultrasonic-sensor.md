@@ -15,7 +15,6 @@ Please, take in mind, that sound speed depends on ambient temperature, about 0.6
 * Supply voltage: +5 VDC
 * Supply current: 30 mA typ; 35 mA max 
 
-# Specification
 
 | What         |             | Comments                                    |
 |--------------|-------------|---------------------------------------------|
