@@ -2,8 +2,6 @@
 
 [Back to sensor blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Sensor-blocks)
 
-# Sensor informationm
-
 BH1721FVC is an digital Ambient Light Sensor IC for I2C bus interface. 
 
 **Features:**
