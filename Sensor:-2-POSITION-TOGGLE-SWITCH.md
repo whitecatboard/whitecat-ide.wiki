@@ -1,6 +1,6 @@
 ![](http://git.whitecatboard.org/2p_switch.png)
 
-![](http://git.whitecatboard.org/key_matrix_4_4.png)
+[Back to sensor blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Sensor-blocks)
 
 # Sensor information
 
@@ -19,4 +19,4 @@
 * Hardware debouncing are not required.
 * When the GPIO level state changes the sensor reads the switch position and a callback is executed reporting the switch position.
 
-![](http://git.whitecatboard.org/key_matrix_4_4.png)
+[Back to sensor blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Sensor-blocks)
