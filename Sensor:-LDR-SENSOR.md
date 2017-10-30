@@ -9,7 +9,7 @@
 | Set () with value () for sensor   | R1<br/>R2              | R1 resistance in ohms (\*\*)<br/>R2 resistance in ohms (\*\*)| 
 |              |                 |                            |
 
-**_(\*)_**
+_(*)_
 
 | lux            | Surfaces illuminated by                         |
 |----------------|-------------------------------------------------|
