@@ -1,3 +1,7 @@
+![](http://git.whitecatboard.org/bh1620fvc.png)
+
+[Back to sensor blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Sensor-blocks)
+
 # Sensor information
 
 BH1620FVC is an analog current output ambient light sensor.
@@ -15,8 +19,6 @@ BH1620FVC is an analog current output ambient light sensor.
 
 | What         |                 | Comments                    |
 |--------------|-----------------|-----------------------------|
-| Identifier   | Illuminance       | ![](http://git.whitecatboard.org/bh1620fvc.png)                            |
-| Sensor | BH1620FVC ||
 | Interface    | ADC             |                             |
 | Read () from sensor     | illuminance     | lux (\*)                         |
 | Set () with value () for sensor   | gain            | 0 = H-Gain mode<br/>1 = M-Gain mode<br/>2 = L-Gain mode| 
@@ -47,3 +49,5 @@ BH1620FVC is an analog current output ambient light sensor.
 | 1000           | Overcast day: typical TV studio lighting        |
 | 10,000–25,000	 | Full daylight (not direct sun)                  |
 | 32,000–100,000 | Direct sunlight
+
+[Back to sensor blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Sensor-blocks)
