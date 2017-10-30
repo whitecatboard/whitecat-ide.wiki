@@ -2,4 +2,4 @@ A script is a collection or stack of blocks that all interlock with one another.
 
 Only scripts that begins with a [Hat block](https://github.com/whitecatboard/whitecat-ide/wiki/Hat-blocks) are executed at some time.
 
-Scripts that not begins with a hat block are considered as a test scripts and are ever executed. This is a common practice in block programming and is used to record that at some point the programmer tested a script. The equivalence in classic programming is comment a part of code.
+Scripts that not begins with a hat block are considered as a test scripts and are ever executed. This is a common practice in block programming and is used to record that at some point the programmer tested a script. The equivalence in classic programming is to comment a part of code.
