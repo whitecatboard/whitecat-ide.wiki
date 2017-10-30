@@ -1,1 +1,1 @@
-A script is a collection or stack of blocks that all interlock with one another.
+A script is a collection or stack of blocks that all interlock with one another. Only scripts that begin with a "Hat block" are executed
