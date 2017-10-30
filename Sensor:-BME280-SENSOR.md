@@ -1,4 +1,4 @@
-![](http://git.whitecatboard.org/bme280.jpg
+![](http://git.whitecatboard.org/bme280.jpg)
 
 [Back to sensor blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Sensor-blocks)
 
