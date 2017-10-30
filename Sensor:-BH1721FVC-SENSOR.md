@@ -1,3 +1,7 @@
+![](http://git.whitecatboard.org/BH1721FVC.png)
+
+[Back to sensor blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Sensor-blocks)
+
 # Sensor informationm
 
 BH1721FVC is an digital Ambient Light Sensor IC for I2C bus interface. 
@@ -17,8 +21,6 @@ BH1721FVC is an digital Ambient Light Sensor IC for I2C bus interface.
 
 | What         |                 | Comments                    |
 |--------------|-----------------|-----------------------------|
-| Category   | Illuminance       | ![](http://git.whitecatboard.org/BH1721FVC.png)                            |
-| Sensor | BH1721FVC | |
 | Interface    | I2C             |                             |
 | Read () from sensor     | illuminance     | lux (\*)                    |
 | Set () with value () for sensor   | resolution      | 0 = Auto-Resolution Mode<br/>1 = H-Resolution Mode<br/>2 = L-Resolution Mode<br/><br/>Default value is H-Resolution Mode | 
@@ -45,3 +47,5 @@ BH1721FVC is an digital Ambient Light Sensor IC for I2C bus interface.
 | 1000           | Overcast day: typical TV studio lighting        |
 | 10,000–25,000	 | Full daylight (not direct sun)                  |
 | 32,000–100,000 | Direct sunlight
+
+[Back to sensor blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Sensor-blocks)
