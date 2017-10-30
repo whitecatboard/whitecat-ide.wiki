@@ -10,7 +10,7 @@
 | Read () from sensor     | key1<br/>key2<br/>key3<br/>key4<br/>key5<br/>key6<br/>key7<br/>key8<br/>key9<br/>key10<br/>key11<br/>key12<br/>key13<br/>key14<br/>key15<br/>key16<br/>             | 1 = key down<br/>0 = key up|
 | Set () with value for sensor  | repeat           | 1 = enable repeat function, 0 = disable.<br/>When enabled this sensor fires a callback when<br/>you press and hold a key on the key matrix.                            |
 |              | repeat delay     | When you press and hold a key on the key matrix,<br>the sensor fires a callback. The pause between pressing<br>the key and when it starts repeating is the repeat<br>delay, expressed in msecs.<br/><br/>Default value is 1500 msecs.
-|              | repeat rate      | After you press and hold down a key on the key matrix, the key starts repeating once the repeat delay expires. The speed at which it repeats is the repeat rate, expressed in msecs.<br/><br/>Default value is 500 msecs.
+|              | repeat rate      | After you press and hold down a key on the key matrix,<br>the key starts repeating once the repeat<br>delay expires. The speed at which it<br>repeats is the repeat rate, expressed<br> in msecs.<br/><br/>Default value is 500 msecs.
 | Callbacks?   | yes            | |
 
 
