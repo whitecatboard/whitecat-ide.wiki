@@ -2,6 +2,8 @@ A script is a collection or stack of [block](https://github.com/whitecatboard/wh
 
 Only scripts that begins with a [Hat block](https://github.com/whitecatboard/whitecat-ide/wiki/Hat-blocks) are executed at some time.
 
-9edc2c20-bdbf-11e7-862f-363031333461
+![](http://git.whitecatboard.org/example_9edc2c20-bdbf-11e7-862f-363031333461_en.png)
+
+[Run](https://ide.whitecatboard.org/?file=9edc2c20-bdbf-11e7-862f-363031333461) this example in The Whitecat IDE.
 
 Scripts that not begins with a hat block are considered as a test scripts and are ever executed. This is a common practice in block programming and is used to record that at some point the programmer tested a script. The equivalence in classic programming is to comment a part of code.
