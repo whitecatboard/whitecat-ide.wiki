@@ -2,8 +2,6 @@
 
 [Back to sensor blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Sensor-blocks)
 
-# Sensor information
-
 The ML8511 is an UV sensor, which is suitable for acquiring UV intensity indoors or outdoors. The ML8511 is
 equipped with an internal amplifier, which converts photo-current to voltage depending on the UV intensity.
 This unique feature offers an easy interface to external circuits such as ADC. In the power down mode, typical
