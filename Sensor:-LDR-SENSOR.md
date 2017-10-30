@@ -1,9 +1,11 @@
+![](http://git.whitecatboard.org/ldr.png)
+
+[Back to sensor blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Sensor-blocks)
+
 # Sensor information
 
 | What         |                 | Comments                    |
 |--------------|-----------------|-----------------------------|
-| Category   | Illuminance             | ![](http://git.whitecatboard.org/ldr.png)                            |
-| Sensor | LDR | |
 | Interface    | ADC             |                             |
 | Read () from sensor     | illuminance     | lux (\*)                         |
 | Set () with value () for sensor   | R1<br/>R2              | R1 resistance in ohms (\*\*)<br/>R2 resistance in ohms (\*\*)| 
@@ -41,3 +43,5 @@ LDR can be placed in the R1 or R2 location:
 Typically the fixed resistor is 10K = 10.000 ohms.
 
 Sensor default values are R1 = 10.000 ohms / R2 = 0. Default settings can be changed setting the sensor properties once sensor is attached (see example code).
+
+[Back to sensor blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Sensor-blocks)
