@@ -10,6 +10,7 @@ Blocks are organised in categories:
 * Communications
   * [CAN blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Can-blocks)
   * [I2C blocks](https://github.com/whitecatboard/whitecat-ide/wiki/I2C-blocks)
+* [Sensor blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Sensor-blocks)
 * [Network blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Network-blocks)
 * [LoRa blocks](https://github.com/whitecatboard/whitecat-ide/wiki/LoRa-blocks)
 * [MQTT blocks](https://github.com/whitecatboard/whitecat-ide/wiki/MQTT-blocks)
