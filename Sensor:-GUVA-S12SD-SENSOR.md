@@ -10,7 +10,7 @@
 | Read () from sensor     | UV Index    | (*)                |
 | [Datasheet](https://cdn-shop.adafruit.com/datasheets/1918guva.pdf)    |             |                            |
 
-**(*)**
+_(*)_
 
 ![](http://git.whitecatboard.org/uv-index.png)
 
