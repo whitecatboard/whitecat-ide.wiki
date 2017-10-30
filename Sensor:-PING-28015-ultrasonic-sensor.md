@@ -2,8 +2,6 @@
 
 [Back to sensor blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Sensor-blocks)
 
-# Sensor information
-
 This sensor provides precise, non-contact distance measurements from about 2 cm to 3 meters.
 
 The PING))) sensor works by transmitting an ultrasonic burst and providing an output pulse that corresponds to the time required for the burst echo to return to the sensor. The distance is calculated by measuring the echo pulse width.
