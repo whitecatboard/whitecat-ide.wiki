@@ -5,3 +5,5 @@ Sensor blocks are [blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Bl
    A shape example of a "Read () from sensor" block:
 
    ![](http://git.whitecatboard.org/shape_sensor_read_en.png)
+
+* Some sensors can be configured. For example, you can configure the resistance values used by the voltage divider of a LDR sensor.
