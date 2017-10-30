@@ -2,4 +2,6 @@ Sensor blocks are [blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Bl
 
 * The reading of a magnitude measured by a sensor sensor is performed by a [Reporter block](https://github.com/whitecatboard/whitecat-ide/wiki/Reporter-blocks). This block reports the value of a certain magnitude measured by the sensor, and in the sensor documentation is noted as "Read () from sensor".
 
+   A shape example of a "Read () from sensor" block:
+
    ![](http://git.whitecatboard.org/shape_sensor_read_en.png)
