@@ -4,7 +4,7 @@ Typically this block is used for:
 
 * Initialize the global variables and data structures.
 * Initialize the hardware.
-* Synchronize the activation of the hat blocks. 
+* Synchronize the activation of other the hat blocks. 
 
 ## Shape
 
