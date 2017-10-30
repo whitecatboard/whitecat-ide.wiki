@@ -1,4 +1,4 @@
-This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Hat block](https://github.com/whitecatboard/whitecat-ide/wiki/Hat-blocks) that is activated when the board is started. Any other hat blocks are not activated until this block ends, unless another block is activated explicitly by it.
+This [block](https://github.com/whitecatboard/whitecat-ide/wiki/Block) is a [Hat block](https://github.com/whitecatboard/whitecat-ide/wiki/Hat-blocks) that is activated when the board is started. Any other hat blocks are not activated until this block ends.
 
 Typically this block is used for:
 
