@@ -2,7 +2,7 @@
 
 [Back to sensor blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Sensor-blocks)
 
-# Specification
+# Sensor information
 
 | What         |                | Comments                   |
 |--------------|----------------|----------------------------|
