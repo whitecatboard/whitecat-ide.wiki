@@ -17,4 +17,4 @@ Hat blocks are shaped so no blocks can go on top or bottom of them. This is the 
    * [When board starts](https://github.com/whitecatboard/whitecat-ide/wiki/When-board-starts)
    * [Forever](https://github.com/whitecatboard/whitecat-ide/wiki/Event:-Forever)
    * [Every () (unit)](https://github.com/whitecatboard/whitecat-ide/wiki/Every-()-(unit))
-   * [When I receive ()](https://github.com/whitecatboard/whitecat-ide/wiki/When-I-receive-())
+   * [When I receive ()](https://github.com/whitecatboard/whitecat-ide/wiki/Event:-When-I-receive-())
