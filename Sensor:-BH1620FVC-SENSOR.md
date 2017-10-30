@@ -2,8 +2,6 @@
 
 [Back to sensor blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Sensor-blocks)
 
-# Sensor information
-
 BH1620FVC is an analog current output ambient light sensor.
 
 **Features:**
