@@ -31,3 +31,5 @@ Hi
 Hi
 
 Note that "This is never printed" is not printed to the screen, because the script not begins with a hat block.
+
+[Run](https://ide.whitecatboard.org/?file=8f054ebb-bdc0-11e7-862f-363031333461) this example in The Whitecat IDE.
