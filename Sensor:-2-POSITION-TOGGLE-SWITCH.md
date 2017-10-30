@@ -6,9 +6,8 @@
 
 | What         |                  | Comments                   |
 |--------------|------------------|----------------------------|
-| Read () from sensor     | pos              | 1 = switch in pos 1<br/>0 = switch in pos 0|
+| Read () from sensor<br>When() changes from sensor     | pos              | 1 = switch in pos 1<br/>0 = switch in pos 0|
 | Set () with value for sensor   | none             |                            |
-| Callbacks?   | yes              | |
 
 * With this sensor you can get the position of a SPST (single-pole, single-throw) switch, or a SPDT (single-pole, double-throw) switch.
 * A SPST has 2 terminals. Connect one terminal to a GPIO, and the other terminal to GND.
