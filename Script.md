@@ -7,8 +7,11 @@ In the following example when the board is started an script is executed:
 ![](http://git.whitecatboard.org/example_9edc2c20-bdbf-11e7-862f-363031333461_en.png)
 
 The above script prints to the screen:
+
 Hello World
+
 Hi
+
 Hi
 
 [Run](https://ide.whitecatboard.org/?file=9edc2c20-bdbf-11e7-862f-363031333461) this example in The Whitecat IDE.
@@ -20,8 +23,11 @@ In the following example when the board is started an script is executed:
 ![](http://git.whitecatboard.org/example_8f054ebb-bdc0-11e7-862f-363031333461_en.png)
 
 The above script prints to the screen:
+
 Hello World
+
 Hi
+
 Hi
 
 Note that "This is never printed" is not printed to the screen, because the script not begins with a hat block.
