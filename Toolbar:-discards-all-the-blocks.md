@@ -1,3 +1,7 @@
-The ![](http://git.whitecatboard.org/trash_button.png) button discards all the blocks from the workspace. When it is pressed, a confirmation for discard all blocks is showed:
+![](http://git.whitecatboard.org/trash_button.png)
+
+The trash button discards all the blocks from the workspace. When it is pressed, a confirmation for discard all blocks is showed:
+
+![](http://git.whitecatboard.org/trash_dialog_en.png)
 
 Press the Cancel button to cancel the action, or press the Ok button to discard the blocks.
