@@ -2,7 +2,7 @@
 
 The trash button discards all the blocks from the workspace or the lua code. When it is pressed, a confirmation for discard all blocks or the lua code is showed:
 
-<kbd>![](http://git.whitecatboard.org/trash_dialog_en.png)</kbd>
+<kbd>![](http://git.whitecatboard.org/trash_dialog1_en.png)</kbd>
 
 <kbd>![](http://git.whitecatboard.org/trash_dialog2_en.png)</kbd>
 
