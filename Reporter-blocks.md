@@ -10,6 +10,6 @@ This is the general shape for a reporter block:
 
 The value of most of the reporter blocks can be watched without the need to execute the program. To watch the value double click the shape:
 
-![Reporter block](http://git.whitecatboard.org/watcher.png)
+![](http://git.whitecatboard.org/watcher.png)
 
-![Reporter block](http://git.whitecatboard.org/watcher-result.png)
+![](http://git.whitecatboard.org/watcher_result.png)
