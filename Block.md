@@ -3,6 +3,7 @@ Blocks are puzzle-piece shapes that are used to create a program. The blocks con
 Block shapes:
 
 * [Hat blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Hat-blocks)
+* [Reporter blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Reporter-blocks)
 
 Blocks are organised in categories:
 
