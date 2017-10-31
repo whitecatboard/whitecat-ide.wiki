@@ -1,1 +1,1 @@
-.
+Stack blocks are the [blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Block) that perform the main commands.
