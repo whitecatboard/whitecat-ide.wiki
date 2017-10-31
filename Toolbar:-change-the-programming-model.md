@@ -2,7 +2,7 @@
 
 ![](http://git.whitecatboard.org/change_model_button2.png)
 
-This button changes the programming model from blocks to lua or from lua to blocks. When it is pressed, a confirmation for change the programming model is showed:
+This buttons changes the programming model from blocks to lua or from lua to blocks. When it is pressed, a confirmation for change the programming model is showed:
 
 <kbd>![](http://git.whitecatboard.org/change_model_dialog1_en.png)</kbd>
 
