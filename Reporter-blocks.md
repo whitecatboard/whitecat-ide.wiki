@@ -4,4 +4,4 @@ A reporter block is a [block](https://github.com/whitecatboard/whitecat-ide/wiki
 
 This is the general shape for a reporter block:
 
-![Hat block](http://git.whitecatboard.org/reporter-block.png)
+![Reporter block](http://git.whitecatboard.org/reporter-block.png)
