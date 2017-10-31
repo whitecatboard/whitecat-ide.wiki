@@ -4,6 +4,7 @@ Block shapes:
 
 * [Hat blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Hat-blocks)
 * [Reporter blocks](https://github.com/whitecatboard/whitecat-ide/wiki/Reporter-blocks)
+* [Stack block](https://github.com/whitecatboard/whitecat-ide/wiki/Stack-blocks)
 
 Blocks are organised in categories:
 
