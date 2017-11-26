@@ -6,6 +6,8 @@ When the developer mode option is enabled the generated code is protected by a t
 
 The developer mode option is useful when you are writing programs, but when the programs have been tested and work correctly, you can disabled it to generate a more simple and efficient code.
 
+![](http://git.whitecatboard.org/developer_mode_1.png)
+
 ```lua
 require("block")
 
@@ -47,6 +49,39 @@ thread.start(function()
     )
   end
   wcBlock.blockEnd(2)
+end)
+
+thread.start(function()
+  -- board is started
+  _eventBoardStarted:broadcast(false)
+end)
+```
+
+```lua
+require("block")
+
+-- this event is for sync the end of the board start with threads
+-- that must wait for this situation
+_eventBoardStarted = event.create()
+
+-- thread
+thread.start(function()
+  _eventBoardStarted:wait()
+
+  while true do
+    -- begin: invert digital pin value pio.GPIO26
+    if ((_pio_GPIO26 == nil) or (_pio_GPIO26 == pio.INPUT)) then
+      _pio_GPIO26 = pio.OUTPUT
+      pio.pin.setdir(pio.OUTPUT, pio.GPIO26)
+      pio.pin.setpull(pio.NOPULL, pio.GPIO26)
+    end
+
+    pio.pin.inv(pio.GPIO26)
+    -- end: invert digital pin value pio.GPIO26
+
+    -- wait some time
+    tmr.delay(math.floor(1))
+  end
 end)
 
 thread.start(function()
