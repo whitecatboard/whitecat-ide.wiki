@@ -2,6 +2,8 @@ Welcome to The Whitecat IDE, an online programming environment for [Lua RTOS](ht
 
 Block programming reduces the learning curve for people who start programming in Lua RTOS, but also allow to develop fast prototypes to expert programmers. In any case the generated Lua code is always available, to learn more about Lua, or to finish your prototype.
 
+Lua programming allows to use all the power of the ESP32 chip.
+
 ![](http://git.whitecatboard.org/how_to_sart_1.png)
 
 or
