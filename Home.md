@@ -2,11 +2,11 @@ Welcome to The Whitecat IDE, an online programming environment for [Lua RTOS](ht
 
 Block programming reduces the learning curve for people who start programming in Lua RTOS, but also allow to develop fast prototypes to expert programmers. In any case the generated Lua code is always available, to learn more about Lua, or to finish your prototype.
 
-![](http://git.whitecatboard.org/how_to_sart_1.png.png)
+![](http://git.whitecatboard.org/how_to_sart_1.png)
 
 or
 
-![](http://git.whitecatboard.org/how_to_sart_2.png.png)
+![](http://git.whitecatboard.org/how_to_sart_2.png)
 
 You decide!
 
