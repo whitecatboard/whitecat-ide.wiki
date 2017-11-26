@@ -1,5 +1,11 @@
 <kbd>![](http://git.whitecatboard.org/how_to_sart_3.png)</kbd>
 
+# Language selector
+
+The language selector allows to change the language IDE.
+
+<kbd>![](http://git.whitecatboard.org/how_to_sart_5.png)</kbd>
+
 # The toolbar
 
 In the toolbar you have a series of icons that execute common actions, such as load an run a program.
