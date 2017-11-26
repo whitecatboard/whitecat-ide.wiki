@@ -16,4 +16,4 @@ You decide!
 
 * Check the [prerequisites](https://github.com/whitecatboard/whitecat-ide/wiki/Prerequisites).
 
-* Sign in to [https://ide.whitecatboard.org](https://ide.whitecatboard.org).
+* Sign in, or log in to [https://ide.whitecatboard.org](https://ide.whitecatboard.org).
