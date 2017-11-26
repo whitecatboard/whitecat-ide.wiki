@@ -2,7 +2,7 @@
 
 This button saves a program. If you are programming in blocks the program is saved in xml format.
 
-If your program has not a filename yet assigned, the following window appears
+If your program hasn't a filename assigned, the following window appears
 
 <kbd>![](http://git.whitecatboard.org/save_program_dialog_en.png)</kbd>
 
