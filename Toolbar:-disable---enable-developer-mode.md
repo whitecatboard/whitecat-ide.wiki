@@ -10,7 +10,7 @@ For example, this program:
 
 ![](http://git.whitecatboard.org/developer_mode_1.png)
 
-The following Lua program is generated, with the developer mode option enabled:
+Lua program generated with the developer mode option enabled:
 
 ```lua
 require("block")
@@ -61,7 +61,7 @@ thread.start(function()
 end)
 ```
 
-The following Lua program is generated, without the developer mode option enabled:
+Lua program generated without the developer mode option enabled:
 
 ```lua
 require("block")
