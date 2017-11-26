@@ -6,4 +6,4 @@ Block programming reduces the learning curve for people who start programming in
 
 * Check the [prerequisites](https://github.com/whitecatboard/whitecat-ide/wiki/Prerequisites).
 
-* Sign in to [https://ide.whitecatboard.org](https://ide.whitecatboard.org) and start to create ESP32 applications in an easy way.
+* Sign in to [https://ide.whitecatboard.org](https://ide.whitecatboard.org).
