@@ -6,7 +6,11 @@ When the developer mode option is enabled the generated code is protected by a t
 
 The developer mode option is useful when you are writing programs, but when the programs have been tested and work correctly, you can disabled it to generate a more simple and efficient code.
 
+For example, this program:
+
 ![](http://git.whitecatboard.org/developer_mode_1.png)
+
+The following Lua program is generated, with the developer mode option enabled:
 
 ```lua
 require("block")
@@ -56,6 +60,8 @@ thread.start(function()
   _eventBoardStarted:broadcast(false)
 end)
 ```
+
+The following Lua program is generated, without the developer mode option enabled:
 
 ```lua
 require("block")
