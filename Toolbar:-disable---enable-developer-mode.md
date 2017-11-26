@@ -15,42 +15,42 @@ _eventBoardStarted = event.create()
 
 -- thread
 thread.start(function()
-	_eventBoardStarted:wait()
+  _eventBoardStarted:wait()
 
-	wcBlock.blockStart(2)
-	while true do
-		try(
-			function()
-				-- begin: invert digital pin value pio.GPIO26
-				try(
-					function()
-						if ((_pio_GPIO26 == nil) or (_pio_GPIO26 == pio.INPUT)) then
-							_pio_GPIO26 = pio.OUTPUT
-							pio.pin.setdir(pio.OUTPUT, pio.GPIO26)
-							pio.pin.setpull(pio.NOPULL, pio.GPIO26)
-						end
+  wcBlock.blockStart(2)
+  while true do
+    try(
+      function()
+        -- begin: invert digital pin value pio.GPIO26
+        try(
+          function()
+            if ((_pio_GPIO26 == nil) or (_pio_GPIO26 == pio.INPUT)) then
+              _pio_GPIO26 = pio.OUTPUT
+              pio.pin.setdir(pio.OUTPUT, pio.GPIO26)
+              pio.pin.setpull(pio.NOPULL, pio.GPIO26)
+            end
 
-						pio.pin.inv(pio.GPIO26)
-					end,
-					function(where, line, err, message)
-						wcBlock.blockError(1, err, message)
-					end
-				)
-				-- end: invert digital pin value pio.GPIO26
+            pio.pin.inv(pio.GPIO26)
+          end,
+          function(where, line, err, message)
+            wcBlock.blockError(1, err, message)
+          end
+        )
+        -- end: invert digital pin value pio.GPIO26
 
-				-- wait some time
-				tmr.delay(math.floor(1))
-			end,
-			function(where, line, err, message)
-				wcBlock.blockError(2, err, message)
-			end
-		)
-	end
-	wcBlock.blockEnd(2)
+        -- wait some time
+        tmr.delay(math.floor(1))
+      end,
+      function(where, line, err, message)
+        wcBlock.blockError(2, err, message)
+      end
+    )
+  end
+  wcBlock.blockEnd(2)
 end)
 
 thread.start(function()
-	-- board is started
-	_eventBoardStarted:broadcast(false)
+  -- board is started
+  _eventBoardStarted:broadcast(false)
 end)
 ```
