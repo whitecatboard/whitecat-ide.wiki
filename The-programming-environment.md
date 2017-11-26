@@ -14,6 +14,6 @@ Click one of the following icons to know what each icon does:
 
 # The toolbox
 
-If you are programming in blocks, the toolbox organizes all the provided blocks in categories.
+If you are programming in blocks, the toolbox organizes all the provided blocks in [categories](https://github.com/whitecatboard/whitecat-ide/wiki/Block).
 
 <kbd>![](http://git.whitecatboard.org/how_to_sart_4.png)</kbd>
