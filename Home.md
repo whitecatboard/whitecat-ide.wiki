@@ -17,3 +17,5 @@ You decide!
 * Check the [prerequisites](https://github.com/whitecatboard/whitecat-ide/wiki/Prerequisites).
 
 * Sign in, or log in to [https://ide.whitecatboard.org](https://ide.whitecatboard.org).
+
+![](http://git.whitecatboard.org/how_to_sart_3.png)
