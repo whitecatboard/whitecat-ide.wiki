@@ -1,6 +1,6 @@
 In the toolbar you have a series of icons that execute common actions, such as load an run a program.
 
-Click one of the following toolbar icons to know what each icon does:
+Click one of the following icons to know what each icon does:
 
 [![](http://git.whitecatboard.org/trash_button.png)](https://github.com/whitecatboard/whitecat-ide/wiki/Toolbar:-delete)
 
