@@ -18,6 +18,4 @@ You decide!
 
 * Sign in, or log in to [https://ide.whitecatboard.org](https://ide.whitecatboard.org).
 
-# Know more about the programming environment
-
-<kbd>![](http://git.whitecatboard.org/how_to_sart_3.png)</kbd>
+* [Know more about the programming environment](https://github.com/whitecatboard/whitecat-ide/wiki/The-programming-environment)
