@@ -33,3 +33,9 @@ Click one of the following icons to know what each icon does:
 If you are programming in blocks, the toolbox organizes all the provided blocks in [categories](https://github.com/whitecatboard/whitecat-ide/wiki/Block).
 
 <kbd>![](http://git.whitecatboard.org/how_to_sart_4.png)</kbd>
+
+# The device console
+
+You can open the device console clicking your board name. You can enter any Lua RTOS command, and interact with your board. To close the console, click your board name again.
+
+<kbd>![](http://git.whitecatboard.org/how_to_sart_9.png)</kbd>
