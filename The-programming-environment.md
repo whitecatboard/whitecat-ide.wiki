@@ -3,3 +3,7 @@
 # The toolbar
 
 [![](http://git.whitecatboard.org/trash_button.png)](https://github.com/whitecatboard/whitecat-ide/wiki/Toolbar:-delete)
+
+![](http://git.whitecatboard.org/change_model_button1.png)
+
+![](http://git.whitecatboard.org/change_model_button2.png)
