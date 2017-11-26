@@ -2,4 +2,4 @@
 
 # The toolbar
 
-![](http://git.whitecatboard.org/trash_button.png): discards all blocks
+[![](http://git.whitecatboard.org/trash_button.png)]()
