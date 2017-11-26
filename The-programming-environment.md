@@ -30,6 +30,8 @@ Click one of the following icons to know what each icon does:
 
 [![](http://git.whitecatboard.org/preview_button.png)](https://github.com/whitecatboard/whitecat-ide/wiki/Toolbar:-preview-generated-code)
 
+[![](http://git.whitecatboard.org/developer_button.png)](https://github.com/whitecatboard/whitecat-ide/wiki/Toolbar:-disable-or-enable-developer-mode)
+
 # The toolbox
 
 If you are programming in blocks, the toolbox organizes all the provided blocks in [categories](https://github.com/whitecatboard/whitecat-ide/wiki/Block).
