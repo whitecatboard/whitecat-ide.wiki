@@ -6,6 +6,4 @@ Block programming reduces the learning curve for people who start programming in
 
 1. Check the [prerequisites](https://github.com/whitecatboard/whitecat-ide/wiki/Prerequisites).
 
-2. Sign in to now and start to create ESP32 applications for Lua RTOS devices in an easy way:
-
-[https://ide.whitecatboard.org](https://ide.whitecatboard.org)
+2. Sign in to [https://ide.whitecatboard.org](https://ide.whitecatboard.org) and start to create ESP32 applications in an easy way.
