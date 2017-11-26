@@ -8,7 +8,7 @@ The language selector allows to change the language IDE.
 
 # Getting help
 
-The IDE has an interactive help system. If you need help for any IDE component right click the component and click the Help option from the contextual menu.
+The IDE has an interactive help system. If you need help for any IDE component right click the component and click the Help option into the contextual menu.
 
 <kbd>![](http://git.whitecatboard.org/how_to_sart_6.png)</kbd>
 
