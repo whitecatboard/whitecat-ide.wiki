@@ -6,6 +6,14 @@ The language selector allows to change the language IDE.
 
 <kbd>![](http://git.whitecatboard.org/how_to_sart_5.png)</kbd>
 
+# Getting help
+
+The IDE has an interactive help system. If you need help for any IDE component right click the component and click the Help option into the contextual menu.
+
+<kbd>![](http://git.whitecatboard.org/how_to_sart_6.png)</kbd>
+<kbd>![](http://git.whitecatboard.org/how_to_sart_7.png)</kbd>
+<kbd>![](http://git.whitecatboard.org/how_to_sart_8.png)</kbd>
+
 # The toolbar
 
 In the toolbar you have a series of icons that execute common actions, such as load an run a program.
